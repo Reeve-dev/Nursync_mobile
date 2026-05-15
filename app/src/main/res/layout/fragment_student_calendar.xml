@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/calendarRoot"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Toolbar Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:strokeWidth="1dp"
+        app:strokeColor="?attr/colorOutline">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/calTitle"
+                android:textStyle="bold"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content" />
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <!-- Today Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnToday"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:text="Today"
+                    android:textColor="?attr/colorOnSurface"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Prev Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPrev"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:text="&lt;"
+                    android:minWidth="48dp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp" />
+
+                <!-- Next Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNext"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:text="&gt;"
+                    android:minWidth="48dp"
+                    android:textColor="?attr/colorOnSurface"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Filters with Material Chips -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/filtersGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        app:singleLine="true"
+        app:singleSelection="false"
+        app:selectionRequired="false"
+        app:chipSpacingHorizontal="6dp"
+        app:chipSpacingVertical="0dp">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chAll"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:text="All"
+            android:checkable="true"
+            android:checked="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:checkedIconVisible="true"
+            app:ensureMinTouchTargetSize="true"
+            app:chipIcon="@drawable/ic_round_select_all_24" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chDuty"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:text="Duty"
+            android:checkable="true"
+            android:checked="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:checkedIconVisible="true"
+            app:ensureMinTouchTargetSize="true"
+            app:chipIcon="@drawable/ic_round_badge_24" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chDidactic"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:text="Didactic"
+            android:checkable="true"
+            android:checked="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:checkedIconVisible="true"
+            app:ensureMinTouchTargetSize="true"
+            app:chipIcon="@drawable/ic_round_menu_book_24" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chDemo"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:text="Return Demo"
+            android:checkable="true"
+            android:checked="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:checkedIconVisible="true"
+            app:ensureMinTouchTargetSize="true"
+            app:chipIcon="@drawable/ic_round_science_24" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chDeadline"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:text="Deadlines"
+            android:checkable="true"
+            android:checked="true"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:checkedIconVisible="true"
+            app:ensureMinTouchTargetSize="true"
+            app:chipIcon="@drawable/ic_round_alarm_24" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Week headers -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView android:text="Sun" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Mon" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Tue" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Wed" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Thu" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Fri" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+        <TextView android:text="Sat" android:gravity="center" android:textSize="12sp"
+            android:textColor="#8892a6" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Calendar grid -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/calGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never"
+        android:scrollbars="none"/>
+</LinearLayout>

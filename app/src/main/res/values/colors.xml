@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <color name="nav_background">#121212</color>
+    <color name="nav_item_icon_tint">#A0A0A0</color>
+    <color name="nav_item_active">#3F51B5</color>
+    <color name="nav_item_text_color_secondary">#80212121</color>
+    <color name="teal_50">#F0FDFA</color>
+
+    <!-- Light slate/gray (like Tailwind slate-100) -->
+    <color name="slate_100">#E2E8F0</color>
+        <color name="tab_green_700">#0EA371</color>
+        <color name="tab_green_bg">#E6F6F1</color>
+    <color name="status_bar_custom">#0EA371</color>
+    <color name="nursync_green">#009B56</color>
+    <!-- res/color/tab_green_100.xml -->
+    <color name="tab_green_100">#DDF7EF</color>
+    <!-- res/color/tab_green_300.xml -->
+    <color name="tab_green_300">#7CD4BE</color>
+    <!-- res/color/tab_green_700.xml -->
+    <color name="text_muted">#64748B</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="border_soft">#E2E8F0</color>
+    <!-- Base colors -->
+    <!-- res/values/colors.xml -->
+    <color name="u18_outline">#000000</color>
+    <color name="u18_ripple">#1F000000</color>
+
+    <color name="u18_lavender_50">#F6F3FF</color>
+    <color name="u18_lavender_200">#E6E0FF</color>
+    <color name="u18_text_primary">#111111</color>
+    <color name="u18_text_muted">#6F6F7A</color>
+
+    <!-- status colors -->
+    <color name="u18_blue">#2563EB</color>     <!-- Scheduled -->
+    <color name="u18_orange">#EA7A28</color>   <!-- Ongoing -->
+    <color name="u18_green">#16A34A</color>
+
+    <color name="black_12">#1F000000</color>
+    <color name="white_12">#1FFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#1F000000</color>
+    <color name="explanation_background">#F5F5F5</color>
+    <color name="error_red">#B00020</color>
+
+    <!-- Theme colors (keep one primary definition)
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color> -->
+
+    <!-- Accent colors -->
+    <color name="blue">#1E88E5</color>
+    <color name="green">#388E3C</color>
+    <color name="red">#D32F2F</color>
+
+
+    <!-- Calendar Check colors -->
+        <!-- Brand / accent-->
+        <color name="indigo_800">#3730A3</color>
+        <color name="indigo_600">#4F46E5</color>
+        <!-- Grays -->
+        <color name="gray_800">#1F2937</color>
+        <color name="gray_500">#6B7280</color>
+        <color name="gray_400">#9CA3AF</color>
+
+        <!-- (Optional) you can reuse these for card strokes, text, etc. -->
+        <color name="outline_light">#E5E7EB</color>
+        <color name="outline_dark">#3F3F46</color>
+
+    <color name="nav_drawer_background">#F9FAFB</color>
+    <!-- very light gray; softer than full white -->
+    <color name="green_600">#16A34A</color> <!-- your brand green -->
+    <color name="surface_light_dark">?attr/colorSurface</color> <!-- safe fallback -->
+    <color name="nav_item_text_enabled">#111827</color>
+    <!-- very dark gray, reads as almost black on light background -->
+
+        <!-- Light mode -->
+    <color name="button_bg">#000000</color>      <!-- light gray -->
+    <color name="button_text">#FFFFFF</color>    <!-- black text -->
+
+
+
+
+
+    <!-- Ward chip background colors -->
+    <color name="ward_or_bg">#E6FFF0</color>
+    <color name="ward_er_bg">#FFEBD9</color>
+    <color name="ward_psych_bg">#EFE5FF</color>
+    <color name="ward_neuro_bg">#E4ECFF</color>
+    <color name="ward_endo_bg">#D9F8FF</color>
+    <color name="ward_isolation_bg">#FFF5CC</color>
+    <color name="ward_onco_bg">#FFE6FF</color>
+    <color name="ward_icu_bg">#FFE5E8</color>
+    <color name="ward_ms_bg">#EAF0F6</color>
+    <color name="ward_pedia_bg">#E0F3FF</color>
+
+    <!-- Newly added -->
+    <color name="ward_nursery_bg">#FFE6F0</color>
+    <color name="ward_dr_bg">#FFE6F0</color>
+    <color name="ward_ob_bg">#FFE6F0</color>
+    <color name="ward_trauma_bg">#FFE5E5</color>
+    <color name="ward_chn_bg">#E6FFF0</color>
+    <color name="ward_disaster_bg">#FFF5CC</color>
+
+    <!-- Ward chip text colors -->
+    <color name="ward_or_text">#0B7A42</color>
+    <color name="ward_er_text">#C84900</color>
+    <color name="ward_psych_text">#6C2CD6</color>
+    <color name="ward_neuro_text">#2E4BBF</color>
+    <color name="ward_endo_text">#007A99</color>
+    <color name="ward_isolation_text">#B57A00</color>
+    <color name="ward_onco_text">#C026D3</color>
+    <color name="ward_icu_text">#D6003D</color>
+    <color name="ward_ms_text">#1F3A5F</color>
+    <color name="ward_pedia_text">#0077CC</color>
+
+    <!-- Newly added -->
+    <color name="ward_nursery_text">#D6006F</color>
+    <color name="ward_dr_text">#D6006F</color>
+    <color name="ward_ob_text">#D6006F</color>
+    <color name="ward_trauma_text">#C70000</color>
+    <color name="ward_chn_text">#007A42</color>
+    <color name="ward_disaster_text">#B57A00</color>
+    <color name="emerald_500">#1F3A5F</color>
+
+    <!-- Default -->
+    <color name="ward_default_bg">#E5E7EB</color>
+    <color name="ward_default_text">#111827</color>
+
+
+        <!-- Status chip background colors -->
+        <color name="chip_green_bg">#D1FADF</color>   <!-- Active -->
+        <color name="chip_blue_bg">#D1E9FF</color>    <!-- Discharged -->
+        <color name="chip_grey_bg">#E5E7EB</color>    <!-- Archived -->
+
+        <!-- Optional text colors (if you want clearer contrast) -->
+        <color name="chip_green_text">#065F46</color>
+        <color name="chip_blue_text">#1E40AF</color>
+        <color name="chip_grey_text">#374151</color>
+
+
+        <!-- Button background colors -->
+        <color name="btn_new_patient_bg">#059669</color>      <!-- Emerald Green -->
+        <color name="btn_new_patient_text">#FFFFFF</color>
+
+        <color name="btn_archives_bg">#F97316</color>         <!-- Vibrant Orange -->
+        <color name="btn_archives_text">#FFFFFF</color>
+
+
+
+        <!-- Outlined button colors -->
+        <color name="btn_records_outline">#9333EA</color>   <!-- Violet -->
+        <color name="btn_edit_outline">#EAB308</color>      <!-- Amber / Yellow -->
+        <color name="btn_archive_outline">#EA580C</color>   <!-- Deep Orange -->
+    <color name="green_6000">#2E7D32</color>
+    <color name="red_600">#C62828</color>
+    <color name="orange_50">#FFF3E0</color>
+    <color name="orange_400">#FFA726</color>
+    <color name="orange_700">#EF6C00</color>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="colorBlack">#000000</color>
+    <color name="buttonTextColor">#616161</color> <!--  Default button text color -->
+
+
+
+
+
+    <!--CI-->
+
+
+        <color name="background">#FFFFFF</color>
+        <color name="primaryText">#1A1A1A</color>
+        <color name="secondaryText">#666666</color>
+        <color name="hintText">#999999</color>
+        <color name="linkColor">#2196F3</color>
+        <color name="buttonTextPrimary">#FFFFFF</color>
+
+
+
+</resources>

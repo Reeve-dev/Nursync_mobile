@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FB">
+
+    <!-- Fake toolbar spacer (same trick as other screens) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="75dp" />
+
+    <LinearLayout
+        android:id="@+id/contentRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Extra spacing below status/app bar -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="75dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNewProtocol"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="New Protocol"
+            android:textAllCaps="false"
+            android:textSize="13sp"
+            android:paddingLeft="18dp"
+            android:paddingRight="18dp"
+            app:cornerRadius="999dp"
+            android:layout_gravity="right"
+            android:backgroundTint="#DC2626"
+            android:textColor="@android:color/white"
+            app:iconPadding="6dp"
+            app:icon="@drawable/ic_add" />
+
+        <!-- HEADER: icon + title + subtitle + New Protocol button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+
+            <!-- Left side: icon + title/subtitle -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/iconHeaderWarning"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginEnd="8dp"
+                    android:src="@drawable/ic_warning" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvPageTitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Emergency Protocols (CI)"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif-medium"
+                        android:textColor="#111827" />
+
+                    <TextView
+                        android:id="@+id/tvPageSubtitle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Quick-access guides for high-risk emergencies (Code Blue, anaphylaxis, stroke, shock, and more)."
+                        android:textSize="11sp"
+                        android:textColor="#6B7280" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Right side: New Protocol button (red pill) -->
+
+        </LinearLayout>
+
+        <!-- Spacing below header -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- TOP BAR: search + filters -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFilters"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="18dp"
+            app:cardUseCompatPadding="true"
+            app:strokeColor="#E5E7EB"
+            app:strokeWidth="1dp"
+            android:backgroundTint="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <!-- ============================ -->
+                <!-- ROW 1: Search + Categories   -->
+                <!-- ============================ -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <!-- SEARCH (left) -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        app:cardCornerRadius="999dp"
+                        app:cardElevation="0dp"
+                        android:backgroundTint="#F9FAFB">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="12dp">
+
+                            <ImageView
+                                android:id="@+id/iconSearch"
+                                android:layout_width="18dp"
+                                android:layout_height="18dp"
+                                android:src="@drawable/ic_search_resize"
+                                app:tint="#9CA3AF" />
+
+                            <EditText
+                                android:id="@+id/etSearch"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginStart="8dp"
+                                android:background="@android:color/transparent"
+                                android:hint="Search title / summary / category"
+                                android:textSize="13sp"
+                                android:singleLine="true"
+                                android:imeOptions="actionSearch" />
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <Space
+                        android:layout_width="12dp"
+                        android:layout_height="1dp" />
+
+                    <!-- CATEGORY (right) -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilCategory"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:boxBackgroundMode="none"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/autoCategory"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:minWidth="110dp"
+                            android:text="All categories"
+                            android:textSize="13sp"
+                            android:paddingStart="4dp"
+                            android:paddingEnd="4dp"
+                            android:background="@android:color/transparent"
+                            android:drawableEnd="@drawable/ic_chevron_down_resize"
+                            android:drawablePadding="4dp"
+                            android:inputType="none" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <!-- SPACING -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <!-- ============================ -->
+                <!-- ROW 2: Severities + Wards   -->
+                <!-- ============================ -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <!-- SEVERITIES -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilSeverity"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="6dp"
+                        app:boxBackgroundMode="none"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/autoSeverity"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="All severities"
+                            android:textSize="13sp"
+                            android:background="@android:color/transparent"
+                            android:drawableEnd="@drawable/ic_chevron_down_resize"
+                            android:drawablePadding="4dp"
+                            android:paddingStart="4dp"
+                            android:paddingEnd="4dp"
+                            android:inputType="none" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- WARDS -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilWard"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="6dp"
+                        app:boxBackgroundMode="none"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/autoWard"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="All wards"
+                            android:textSize="13sp"
+                            android:background="@android:color/transparent"
+                            android:drawableEnd="@drawable/ic_chevron_down_resize"
+                            android:drawablePadding="4dp"
+                            android:paddingStart="4dp"
+                            android:paddingEnd="4dp"
+                            android:inputType="none" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <!-- SPACING -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="10dp" />
+
+                <!-- ============================ -->
+                <!-- ROW 3: Status + Per Page + Apply -->
+                <!-- ============================ -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <!-- STATUS -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilStatus"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                        android:layout_width="199dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="0.5"
+                        app:boxBackgroundMode="none"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/autoStatus"
+                            android:layout_width="199dp"
+                            android:layout_height="wrap_content"
+                            android:background="@android:color/transparent"
+                            android:drawableEnd="@drawable/ic_chevron_down_resize"
+                            android:drawablePadding="4dp"
+                            android:inputType="none"
+                            android:paddingStart="4dp"
+                            android:paddingEnd="4dp"
+                            android:text="Active (Draft + Published)"
+                            android:textSize="13sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- PER PAGE (Outlined Chip-like) -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilPerPage"
+                        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        app:boxBackgroundMode="outline"
+                        app:boxStrokeColor="#111827"
+                        app:boxStrokeWidth="1dp"
+                        app:boxCornerRadiusTopStart="999dp"
+                        app:boxCornerRadiusTopEnd="999dp"
+                        app:boxCornerRadiusBottomStart="999dp"
+                        app:boxCornerRadiusBottomEnd="999dp"
+                        app:hintEnabled="false">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/autoPerPage"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="12 / page"
+                            android:textSize="13sp"
+                            android:background="@android:color/transparent"
+                            android:paddingStart="8dp"
+                            android:paddingEnd="8dp"
+                            android:drawableEnd="@drawable/ic_chevron_down_resize"
+                            android:drawablePadding="4dp"
+                            android:inputType="none" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- spacing below filters -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp" />
+
+        <!-- LIST AREA: RecyclerView inside SwipeRefresh -->
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/swipeRefreshProtocols"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvProtocols"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="8dp"
+                android:overScrollMode="never" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <!-- FOOTER: showing X – Y of Z protocols -->
+        <TextView
+            android:id="@+id/tvFooterSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Showing 0 – 0 of 0 protocols"
+            android:textSize="11sp"
+            android:textColor="#6B7280" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

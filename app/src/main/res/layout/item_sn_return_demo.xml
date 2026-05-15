@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    android:elevation="2dp"
+    app:cardCornerRadius="18dp"
+    app:cardUseCompatPadding="true"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- ▣ Title + status icon -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <ImageView
+                android:id="@+id/ivStatus"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:background="@drawable/bg_ep_status_published"
+                android:src="@drawable/ic_procedureguide"
+                app:tint="#1CBF9A" />
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Family Planning Counseling (GATHER Approach)"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="16sp"
+                android:textColor="#1A1D1F" />
+
+            <ImageView
+                android:id="@+id/ivStatus"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:background="@drawable/bg_ep_status_published"
+                android:src="@drawable/ic_procedureguide"
+                app:tint="#1CBF9A" />
+        </LinearLayout>
+
+        <!-- ▣ Description -->
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Offer voluntary, rights-based FP counseling; assist with method selection and referral."
+            android:textSize="14sp"
+            android:fontFamily="sans-serif"
+            android:textColor="#5F6B7A" />
+
+        <!-- ▣ Area chip + meta info -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Area chip (green tint) -->
+            <TextView
+                android:id="@+id/tvAreaChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:background="@drawable/chip_area_green"
+                android:text="Community Health (CHN)"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="#1CBF9A" />
+
+            <TextView
+                android:id="@+id/tvSteps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="0 steps"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif"
+                android:textColor="#8A96A3"/>
+
+            <!-- updated at -->
+            <TextView
+                android:id="@+id/tvUpdatedAt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Updated 6 days ago"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif"
+                android:textColor="#8A96A3"/>
+        </LinearLayout>
+
+        <!-- ▣ Tags row -->
+        <!-- Tags row -->
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/layoutTags"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:flexWrap="wrap"
+            app:flexDirection="row"
+            android:layout_marginTop="8dp">
+
+        <!-- Template text view (kept but hidden, you can delete if you want) -->
+            <TextView
+                android:id="@+id/tvTagSample"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/filter_chip_background"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="sample"
+                android:textSize="12sp"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone" />
+        </com.google.android.flexbox.FlexboxLayout>
+
+        <!-- ▣ Button row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:layout_marginTop="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewProcedure"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View Procedure"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif-medium"
+                android:textColor="#394150"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                app:strokeColor="#D0D5DD"
+                app:strokeWidth="1dp"
+                app:icon="@drawable/ic_view"
+                app:iconPadding="8dp"
+                app:iconTint="#3A4353"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

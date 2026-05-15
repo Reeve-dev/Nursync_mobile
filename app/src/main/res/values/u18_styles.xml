@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Toolbar -->
+    <style name="U18.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+    <style name="U18.ToolbarSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- Tabs -->
+    <style name="U18.TabText" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+
+    <!-- Card text system -->
+    <style name="U18.TitleMedium" parent="TextAppearance.Material3.TitleMedium"/>
+    <style name="U18.Body" parent="TextAppearance.Material3.BodyMedium"/>
+    <style name="U18.BodyMono" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">monospace</item>
+        <item name="fontFamily">monospace</item>
+    </style>
+    <style name="U18.Caption" parent="TextAppearance.Material3.BodySmall"/>
+
+</resources>

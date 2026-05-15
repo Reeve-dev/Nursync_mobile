@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="75dp">
+
+
+
+    <LinearLayout
+        android:id="@+id/contentRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <!-- Replaced Toolbar with TextView -->
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:id="@+id/iconTitle"
+                android:layout_width="34dp"
+                android:layout_height="33dp"
+                android:padding="6dp"
+                android:background="@drawable/bg_icon_lightblue"
+                android:src="@drawable/ic_clipboard_resize"
+                app:tint="#1D4ED8" />
+
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Chartings · Patients &amp; Tasks"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginStart="12dp"
+                android:paddingVertical="2dp"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#0F172A" />
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/tvPageSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Manage active and discharged patients, open their chartings, and keep bedside tasks organized."
+            android:textColor="#64748B"
+            android:textSize="12sp"
+            android:paddingTop="4dp" />
+
+        <!-- Top actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingTop="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNewPatient"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="New Patient"
+                android:textSize="15dp"
+                android:textColor="@color/btn_new_patient_text"
+                app:backgroundTint="@color/btn_new_patient_bg"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_add"
+                app:iconTint="@color/btn_new_patient_text"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                android:fontFamily="sans-serif-medium" />
+
+            <Space
+                android:layout_width="50dp"
+                android:layout_height="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnArchives"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Archives"
+                android:textSize="15dp"
+                android:textColor="@color/btn_archives_text"
+                app:backgroundTint="@color/btn_archives_bg"
+                app:cornerRadius="12dp"
+                app:icon="@drawable/ic_archive"
+                app:iconTint="@color/btn_archives_text"
+                app:iconPadding="8dp"
+                app:iconGravity="textStart"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
+
+        <!-- Search Row -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+
+            android:background="@drawable/bg_search_pill"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="6dp"
+            app:boxBackgroundMode="none"
+            app:startIconDrawable="@drawable/ic_search_resize"
+            app:startIconTint="#94A3B8"
+            app:hintEnabled="false">
+
+            <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:inputType="text"
+                android:maxLines="1"
+                android:hint="Search (name, MRN, unit, attending)..."
+                android:textColorHint="#94A3B8"
+                android:textSize="16dp"
+                android:paddingStart="4dp"
+                android:paddingEnd="4dp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+
+
+        <!-- Second Row: Unit + Status -->
+        <LinearLayout
+            android:id="@+id/filterRow2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical">
+
+            <!-- Unit/Ward dropdown -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilUnit"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="All Units/Wards"
+                app:boxCornerRadiusTopStart="22dp"
+                app:boxCornerRadiusTopEnd="22dp"
+                app:boxCornerRadiusBottomStart="22dp"
+                app:boxCornerRadiusBottomEnd="22dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E4ECF5"
+                app:boxBackgroundColor="#FFFFFF">
+
+                <!-- change this 👇 -->
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/autoUnit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <Space
+                android:layout_width="10dp"
+                android:layout_height="0dp" />
+
+            <!-- Status dropdown -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilStatus"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="All Statuses"
+                app:boxCornerRadiusTopStart="22dp"
+                app:boxCornerRadiusTopEnd="22dp"
+                app:boxCornerRadiusBottomStart="22dp"
+                app:boxCornerRadiusBottomEnd="22dp"
+                app:boxStrokeWidth="1dp"
+                app:boxStrokeColor="#E4ECF5"
+                app:boxBackgroundColor="#FFFFFF">
+
+                <!-- and this 👇 -->
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/autoStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+        </LinearLayout>
+
+
+        <!-- List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPatients"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp" />
+
+        <!-- Empty state -->
+        <TextView
+            android:id="@+id/tvEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No patients found. Try adjusting your filters."
+            android:textAlignment="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp"
+            android:visibility="gone"
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:fontFamily="sans-serif" />
+
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

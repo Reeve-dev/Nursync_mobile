@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Clinical Experience"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update your story or add new media for student nurses."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- BASIC DETAILS Section -->
+        <TextView
+            android:id="@+id/tvBasicDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BASIC DETAILS"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Story Title * -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilStoryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Story title *"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etStoryTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Iololo" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Word / area and Status in one row -->
+        <LinearLayout
+            android:id="@+id/rowWordStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="24dp"
+            android:weightSum="2">
+
+            <!-- Word / area -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+                <TextView
+                    android:id="@+id/tvWordLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Word / area"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+                <Spinner
+                    android:id="@+id/spinnerWord"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Status -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:id="@+id/tvStatusLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Status"
+                    android:textSize="14sp"
+                    android:layout_marginBottom="4dp" />
+                <Spinner
+                    android:id="@+id/spinnerStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- STORY CONTENT Section -->
+        <TextView
+            android:id="@+id/tvStoryContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="STORY CONTENT"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Short summary * -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilShortSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Short summary *"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etShortSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Key takeaways" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Ideal -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilIdeal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Key takeaways"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="16dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etIdeal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="okold!" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+        <!-- Full story * -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilFullStory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Full story *"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_marginBottom="24dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etFullStory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="oblo" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- CURRENT MEDIA ATTACHMENTS Section -->
+        <TextView
+            android:id="@+id/tvCurrentMedia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CURRENT MEDIA ATTACHMENTS"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Media Attachment Item -->
+        <LinearLayout
+            android:id="@+id/mediaAttachmentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp">
+
+            <!-- File name -->
+            <TextView
+                android:id="@+id/tvFileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="file_1765261575842_0.mp4"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <!-- File hash -->
+            <TextView
+                android:id="@+id/tvFileHash"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="776005d8f4447cc98c1eeb6c0096ddff1mp4"
+                android:textColor="@color/text_secondary"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Duration and Remove button row -->
+            <LinearLayout
+                android:id="@+id/rowMediaActions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Duration -->
+                <TextView
+                    android:id="@+id/tvDuration"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="0:00"
+                    android:textColor="@color/text_secondary" />
+
+                <!-- Remove Button -->
+                <Button
+                    android:id="@+id/buttonRemove"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Remove"
+                    android:textColor="@color/error_red"
+                    style="@style/Widget.MaterialComponents.Button.TextButton" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- ADD MORE MEDIA Section -->
+        <TextView
+            android:id="@+id/tvAddMoreMedia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADD MORE MEDIA"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Upload instruction 1 -->
+        <TextView
+            android:id="@+id/tvUploadTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload new attachments"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Upload instruction 2 -->
+        <TextView
+            android:id="@+id/tvUploadInfo1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Photos &amp; short videos are allowed. Larger files may be rejected by the server."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Upload instruction 3 -->
+        <TextView
+            android:id="@+id/tvUploadInfo2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You may attach up to its files (images or short videos, max=50MB each)."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Choose Files Button -->
+        <Button
+            android:id="@+id/buttonChooseFiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose files"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Update Story Button -->
+        <Button
+            android:id="@+id/buttonUpdateStory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Story"
+            android:textAllCaps="false"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+</ScrollView>

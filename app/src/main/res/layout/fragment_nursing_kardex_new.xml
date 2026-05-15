@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#66000000"
+    android:paddingTop="75dp">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="22dp"
+        app:cardCornerRadius="20dp"
+        app:cardUseCompatPadding="true"
+        app:strokeWidth="1dp"
+        app:strokeColor="#E5E7EB">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <!-- HEADER -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="New Nursing Kardex Entry"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#111827" />
+
+                <!-- =============================== -->
+                <!-- Updated For -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:text="Updated For *"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp"
+                    android:layout_marginTop="4dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etUpdatedFor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="mm/dd/yyyy --- --"
+                        android:focusable="false"
+                        android:clickable="true"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- =============================== -->
+                <!-- Diagnosis -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Diagnosis"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    android:layout_marginTop="4dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etDiagnosis"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g., PNA, Type 2 DM, HTN; post-op care"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- =============================== -->
+                <!-- Diet -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Diet"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etDiet"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g., Regular, Soft diet, NPO after midnight"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- =============================== -->
+                <!-- Activity -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Activity"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etActivity"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g., Bed rest, Up ad lib with assist"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- =============================== -->
+                <!-- Medications / IV Fluids -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Medications / IV Fluids"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etMeds"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:gravity="top"
+                        android:hint="Key maintenance meds, PRNs, IV fluids with rates"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- =============================== -->
+                <!-- Nursing Orders -->
+                <!-- =============================== -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Nursing Orders"
+                    android:textSize="13sp"
+                    android:textColor="#374151"/>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    app:boxBackgroundMode="outline"
+                    app:boxStrokeWidth="1dp"
+                    app:boxCornerRadiusTopStart="14dp"
+                    app:boxCornerRadiusTopEnd="14dp"
+                    app:boxCornerRadiusBottomStart="14dp"
+                    app:boxCornerRadiusBottomEnd="14dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etOrders"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:gravity="top"
+                        android:hint="Monitoring, safety, I&amp;O, labs, teaching…"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <!-- =============================== -->
+                <!-- K A R D E X   H E L P E R   P A N E L -->
+                <!-- =============================== -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="26dp"
+                    app:cardCornerRadius="12dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="#E5E7EB"
+                    app:cardBackgroundColor="#F9FAFB">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="16dp"
+                        android:orientation="vertical">
+
+                        <!-- Title -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Kardex Helper Panel"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#111827"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="Quickly fill common Kardex sections using standard patterns."
+                            android:textColor="#6B7280"
+                            android:textSize="12sp"/>
+
+
+                        <!-- Diagnosis helper -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="Diagnosis / profile"
+                            android:textColor="#374151"
+                            android:textSize="12sp"/>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnDxPattern"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Insert Dx pattern"
+                            android:textAllCaps="false"
+                            android:layout_marginTop="6dp"
+                            android:paddingLeft="16dp"
+                            android:paddingRight="16dp"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="999dp"
+                            android:backgroundTint="#E5E7EB"
+                            android:textColor="#111827"
+                            app:icon="@drawable/ic_charts"
+                            app:iconGravity="textStart"
+                            app:iconTint="?attr/colorOnSurface"
+                            app:iconPadding="8dp"/>
+
+
+                        <!-- Diet -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:text="Diet"
+                            android:textSize="12sp"
+                            android:textColor="#374151"/>
+
+                        <LinearLayout
+                            android:id="@+id/chipGroupDiet"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="6dp"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipDietRegular"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:backgroundTint="#E5E7EB"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"
+                                android:text="Regular / house diet"
+                                android:textAllCaps="false"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipDietSoft"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:backgroundTint="#E5E7EB"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"
+                                android:text="Soft diet"
+                                android:textAllCaps="false"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipDietNpo"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:backgroundTint="#E5E7EB"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"
+                                android:text="NPO w/ instructions"
+                                android:textAllCaps="false"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp" />
+                        </LinearLayout>
+
+
+                        <!-- Activity -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="Activity"
+                            android:textSize="12sp"
+                            android:textColor="#374151"/>
+
+                        <LinearLayout
+                            android:id="@+id/chipGroupActivity"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="6dp">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipActivitySbr"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Strict bed rest"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipActivityBr"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="BR with assist"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipActivityUpAdLib"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="Up ad lib"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+                        </LinearLayout>
+
+                        <!-- Meds helper -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="Meds / IV snapshot"
+                            android:textColor="#374151"
+                            android:textSize="12sp"/>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnMedsPattern"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Insert meds &amp; IV pattern"
+                            android:textAllCaps="false"
+                            android:layout_marginTop="6dp"
+                            android:paddingLeft="16dp"
+                            android:paddingRight="16dp"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="999dp"
+                            android:backgroundTint="#E5E7EB"
+                            android:textColor="#111827"
+                            app:icon="@drawable/ic_drugguide"
+                            app:iconGravity="textStart"
+                            app:iconTint="?attr/colorOnSurface"
+                            app:iconPadding="8dp"/>
+
+                        <!-- Nursing Orders -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="18dp"
+                            android:text="Nursing orders"
+                            android:textColor="#374151"
+                            android:textSize="12sp"/>
+
+                        <LinearLayout
+                            android:id="@+id/chipGroupOrders"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="6dp">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipOrderRoutine"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Routine monitoring"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipOrderSafety"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="Safety / risk orders"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/chipOrderIo"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:text="I&amp;O &amp; turning schedule"
+                                android:textAllCaps="false"
+                                android:backgroundTint="#E5E7EB"
+                                android:textColor="#111827"
+                                app:cornerRadius="999dp"
+                                app:strokeWidth="1dp"
+                                android:paddingLeft="18dp"
+                                android:paddingRight="18dp"/>
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+
+                <!-- =============================== -->
+                <!-- ACTION BUTTONS -->
+                <!-- =============================== -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:gravity="end"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnCancel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cancel"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E5E7EB"
+                        app:strokeWidth="1dp"
+                        app:cornerRadius="10dp"
+                        android:textColor="#111827"/>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSave"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:text="Save"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#16A34A"
+                        android:textColor="@android:color/white"
+                        app:cornerRadius="10dp"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

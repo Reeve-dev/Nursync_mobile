@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="units_mass">
+        <item>mcg</item>
+        <item>mg</item>
+        <item>g</item>
+    </string-array>
+
+
+    <string-array name="nurses_note_formats">
+        <item>Narrative</item>
+        <item>SOAP</item>
+        <item>DAR</item>
+        <item>PIE</item>
+        <item>Focus</item>
+    </string-array>
+
+    <string-array name="wards_array">
+        <item>Medical Ward (MS)</item>
+        <item>Surgical Ward (SR)</item>
+        <item>Intensive Care Unit (ICU)</item>
+        <item>Obstetrics Ward (OB)</item>
+        <item>Emergency Room (ER)</item>
+        <item>Pediatric Ward (PEDIA)</item>
+        <item>Community/CHN</item>
+        <item>Delivery Room (DR)</item>
+        <item>Operating Room (OR)</item>
+        <item>Oncology</item>
+        <item>Geriatric</item>
+        <item>Orthopedic</item>
+        <item>Psychiatric</item>
+        <item>Medicine</item>
+        <item>Surgery</item>
+    </string-array>
+
+    <string-array name="equipment_categories">
+        <item>All categories</item>
+        <item>Community</item>
+        <item>Critical Care</item>
+        <item>Emergency</item>
+        <item>Furniture</item>
+        <item>General</item>
+        <item>Laboratory</item>
+        <item>Maternal/Child</item>
+        <item>Monitoring</item>
+        <item>Onco</item>
+        <item>Ortho</item>
+        <item>Procedures</item>
+        <item>Psych</item>
+        <item>Renal</item>
+        <item>Respiratory</item>
+        <item>Simulation</item>
+        <item>Surgery/OR</item>
+        <item>Ward</item>
+    </string-array>
+
+    <string-array name="ward_list">
+        <item>All wards</item>
+        <item>All</item>
+        <item>All/ER/ICU</item>
+        <item>All/ER/MS</item>
+        <item>All/ICU</item>
+        <item>All/ICU/ER</item>
+        <item>CHN</item>
+        <item>Dialysis</item>
+        <item>ER</item>
+        <item>ICU</item>
+        <item>ICU/Ward</item>
+        <item>Lab</item>
+        <item>MS</item>
+        <item>OB/DR</item>
+        <item>Onco</item>
+        <item>OR</item>
+        <item>OR/DR/ER</item>
+        <item>Ortho</item>
+        <item>Pedia</item>
+        <item>Pedia/NICU</item>
+        <item>Psych</item>
+        <item>Skills Lab</item>
+    </string-array>
+
+    <string-array name="nurse_types">
+        <item>Select nurse type</item>
+        <item>Nurse Practitioner</item>
+        <item>Emergency room nurse</item>
+        <item>Oncology nursing</item>
+        <item>Labor and Delivery Nurse</item>
+        <item>Licensed Practical Nurse</item>
+        <item>Nurse Anesthetist</item>
+        <item>Cardiac nurse</item>
+        <item>Clinical nurse specialist</item>
+        <item>Home Health nurse</item>
+        <item>Nurse educator</item>
+        <item>Nurse midwife</item>
+        <item>Critical care nursing</item>
+        <item>ICU nurse</item>
+        <item>Mental health nursing</item>
+        <item>Pediatric nursing</item>
+        <item>Surgical nurse</item>
+        <item>Travel Nurse</item>
+        <item>Informatics nurse</item>
+        <item>Public Health Nurse</item>
+        <item>Geriatic Nurse</item>
+        <item>NICU Nurse</item>
+        <item>Nurse administrator</item>
+        <item>Operating Room</item>
+    </string-array>
+
+
+        <string-array name="ward_options">
+            <item>-</item>
+            <item>Medical Ward (MS)</item>
+            <item>Surgical Ward (SR)</item>
+            <item>Medical–Surgical Ward</item>
+            <item>ICU</item>
+            <item>CCU</item>
+            <item>NICU</item>
+            <item>PICU</item>
+            <item>OB</item>
+            <item>DR</item>
+            <item>PEDIA</item>
+            <item>Nursary</item>
+            <item>ER</item>
+            <item>OR</item>
+            <item>PACU/Recovery</item>
+            <item>Oncology</item>
+            <item>Orthopedics</item>
+            <item>Neurology</item>
+            <item>Psychiatric</item>
+            <item>Geriatric</item>
+            <item>Rehabilitation</item>
+            <item>Dialysis</item>
+            <item>Burn Unit</item>
+            <item>Triage</item>
+            <item>Isolation</item>
+            <item>Infection Control</item>
+            <item>Community Health Nursing</item>
+        </string-array>
+
+    <string-array name="sex_options">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <string-array name="status_options">
+        <item>Active</item>
+        <item>Discharged</item>
+        <item>Archived</item>
+    </string-array>
+
+
+
+
+
+
+
+</resources>

@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#66000000"
+    android:paddingTop="75dp">
+
+    <!-- Modal Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="18dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/textTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="New Shift Handover"
+                    android:textColor="#111827"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <!-- Extra close button -->
+                <ImageButton
+                    android:id="@+id/btnClose"
+                    android:layout_width="32dp"
+                    android:visibility="gone"
+                    android:layout_height="32dp"
+                    android:background="@android:color/transparent"
+                    android:src="@android:drawable/ic_menu_close_clear_cancel"
+                    android:padding="6dp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/textSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+
+                android:text="Log an SBAR-style handover for this patient."
+                android:textColor="#6B7280"
+                android:textSize="13sp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="#E5E7EB" />
+
+            <!-- Scrollable Content -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="12dp"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- MAIN HANDOVER CARD -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:cardCornerRadius="16dp"
+                        app:strokeColor="#D1D5DB"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <!-- Handover time + shift -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal">
+
+                                <!-- Handover Time -->
+                                <com.google.android.material.textfield.TextInputLayout
+                                    android:id="@+id/layoutHandoverTime"
+                                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:layout_marginEnd="8dp"
+                                    android:hint="Handover Time *"
+                                    app:endIconMode="custom"
+                                    app:endIconContentDescription="Pick date and time"
+                                    app:endIconDrawable="@drawable/ic_calendar_resize">
+
+                                    <com.google.android.material.textfield.TextInputEditText
+                                        android:id="@+id/inputHandoverTime"
+                                        android:layout_width="171dp"
+                                        android:layout_height="wrap_content"
+                                        android:clickable="true"
+                                        android:focusable="false"
+                                        android:hint="mm/dd/yyyy --:-- --"
+                                        android:textSize="10sp"
+                                        tools:text="11/27/2025 07:30 AM" />
+                                </com.google.android.material.textfield.TextInputLayout>
+
+                                <!-- Shift -->
+                                <com.google.android.material.textfield.TextInputLayout
+                                    android:id="@+id/layoutShift"
+                                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:hint="Shift">
+
+                                    <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                                        android:id="@+id/inputShift"
+                                        android:layout_width="120dp"
+                                        android:layout_height="wrap_content"
+                                        android:inputType="none"
+                                        android:textSize="10sp"
+                                        tools:text="AM" />
+                                </com.google.android.material.textfield.TextInputLayout>
+                            </LinearLayout>
+
+                            <!-- From / To nurse -->
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/layoutFromNurse"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:hint="From Nurse">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/inputFromNurse"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textPersonName"
+                                    tools:text="RN Santos" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/layoutToNurse"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:hint="To Nurse">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/inputToNurse"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:inputType="textPersonName"
+                                    tools:text="RN Dela Cruz" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <!-- Summary -->
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/layoutSummary"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:hint="Summary">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/inputSummary"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="120dp"
+                                    android:gravity="top|start"
+                                    android:inputType="textMultiLine"
+                                    android:maxLines="5"
+                                    android:minLines="3"
+                                    tools:text="Brief SBAR-style summary of patient condition and events this shift." />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <!-- Pending Orders / Tasks -->
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:id="@+id/layoutPendingOrders"
+                                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:hint="Pending Orders / Tasks">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/inputPendingOrders"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="120dp"
+                                    android:gravity="top|start"
+                                    android:inputType="textMultiLine"
+                                    android:maxLines="5"
+                                    android:minLines="3"
+                                    tools:text="Outstanding labs, meds, procedures, referrals, teaching, follow-up." />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <!-- HANDOVER HELPER PANEL CARD -->
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/cardHelperPanel"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginBottom="4dp"
+                        android:backgroundTint="#F9FAFB"
+                        app:cardCornerRadius="16dp"
+                        app:strokeColor="#D1D5DB"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:id="@+id/textHelperTitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Handover Helper Panel"
+                                android:textStyle="bold"
+                                android:textSize="14sp"
+                                android:textColor="#111827" />
+
+                            <TextView
+                                android:id="@+id/textHelperSubtitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:text="Build a quick SBAR-style handover using vitals, I&amp;O, meds, and IV info."
+                                android:textColor="#6B7280"
+                                android:textSize="12sp" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:layout_marginTop="12dp"
+                                android:background="#E5E7EB" />
+
+                            <!-- SBAR skeleton -->
+                            <TextView
+                                android:id="@+id/textSectionSbar"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:text="SBAR skeleton"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:textColor="#111827" />
+
+                            <com.google.android.material.chip.ChipGroup
+                                android:id="@+id/groupSbar"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                app:singleLine="false"
+                                app:singleSelection="false">
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSbarTemplate"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Insert SBAR template"
+                                    app:chipIcon="@drawable/ic_clipboard"
+                                    app:chipIconVisible="true" />
+                            </com.google.android.material.chip.ChipGroup>
+
+                            <!-- Summary snippets -->
+                            <TextView
+                                android:id="@+id/textSectionSummarySnippets"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="14dp"
+                                android:text="Summary snippets"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:textColor="#111827" />
+
+                            <com.google.android.material.chip.ChipGroup
+                                android:id="@+id/groupSummarySnippets"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                app:singleLine="false"
+                                app:singleSelection="false">
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSummaryVitalsPain"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Vitals &amp; pain"
+                                    app:chipIcon="@drawable/ic_heartrate"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSummaryIoBalance"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="I&amp;O / fluid balance"
+                                    app:chipIcon="@drawable/ic_water_drop"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSummaryMedsGivenDue"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Meds given / due"
+                                    app:chipIcon="@drawable/ic_drugguide"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSummaryIvRunning"
+                                    android:layout_height="wrap_content"
+                                    android:layout_width="wrap_content"
+                                    android:text="IV infusions running"
+                                    app:chipIcon="@drawable/ic_droplet"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipSummaryRisksPrecautions"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Risks &amp; precautions"
+                                    app:chipIcon="@drawable/ic_warning"
+                                    app:chipIconVisible="true" />
+                            </com.google.android.material.chip.ChipGroup>
+
+                            <TextView
+                                android:id="@+id/textHelperNote"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                android:text="Use outputs from Vitals, I&amp;O, MAR, and Treatment calculators to fill in the blanks."
+                                android:textSize="11sp"
+                                android:textColor="#9CA3AF" />
+
+                            <!-- Pending tasks patterns -->
+                            <TextView
+                                android:id="@+id/textSectionTasks"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="14dp"
+                                android:text="Pending tasks patterns"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:textColor="#111827" />
+
+                            <com.google.android.material.chip.ChipGroup
+                                android:id="@+id/groupTasksPatterns"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="6dp"
+                                app:singleLine="false"
+                                app:singleSelection="false">
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipTasksLabsDiagnostics"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Labs / diagnostics"
+                                    app:chipIcon="@drawable/ic_eraser"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipTasksMedsIv"
+
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Meds &amp; IV tasks"
+                                    app:chipIcon="@drawable/ic_clock"
+                                    app:chipIconVisible="true" />
+
+                                <com.google.android.material.chip.Chip
+                                    android:id="@+id/chipTasksNursingTeaching"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Nursing / teaching"
+                                    app:chipIcon="@drawable/ic_clipboard"
+                                    app:chipIconVisible="true" />
+                            </com.google.android.material.chip.ChipGroup>
+
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- FOOTER BUTTONS -->
+            <LinearLayout
+                android:id="@+id/layoutActions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cancel"
+                    android:backgroundTint="#E5E7EB"
+                    android:textColor="?attr/colorOnSurface"
+                    app:cornerRadius="10dp"
+                    app:strokeWidth="1dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Save"
+                    android:backgroundTint="#16A34A"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

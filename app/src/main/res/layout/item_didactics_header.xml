@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="6dp">
+
+
+
+    <TextView
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Didactics"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:textColor="?attr/colorOnSurface"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp" />
+
+
+
+
+
+
+    <!-- Line 1: “Didactics by … for CODE” -->
+
+    <TextView
+        android:id="@+id/tvHeader1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="?attr/colorOnSurface"
+        android:maxLines="2"
+        android:ellipsize="end"/>
+
+    <!-- Line 2: “— Course Title  •  Section  •  Semester  •  SY: …” -->
+    <TextView
+        android:id="@+id/tvHeader2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textSize="12sp"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:maxLines="3"
+        android:ellipsize="end"/>
+</LinearLayout>

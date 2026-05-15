@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground">
+
+    <!-- 🔵 NEW TOP LINEARLAYOUT (16dp padding) -->
+    <LinearLayout
+        android:id="@+id/topBarContainer"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- (You can put something here later like toolbar, nav, filter bar, etc.) -->
+
+    <!-- 🔵 MAIN CONTENT WRAPPER (75dp paddingTop) -->
+    <LinearLayout
+        android:id="@+id/contentWrapper"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="75dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvNursingRefTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nursing References"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvNursingRefSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Curated evidence-based sites and tools used by nurses in clinical and academic settings."
+            android:textSize="14sp"
+            android:paddingTop="4dp"/>
+
+        <!-- Search row -->
+        <LinearLayout
+            android:id="@+id/layoutSearchNursingRef"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <!-- Search pill -->
+            <LinearLayout
+                android:id="@+id/searchContainerNursingRef"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="@drawable/search_background">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_search_resize"
+                    android:contentDescription="@string/search" />
+
+                <EditText
+                    android:id="@+id/etSearchNursingRef"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:hint="Search title / source / description"
+                    android:paddingStart="8dp"
+                    android:textSize="14sp"
+                    android:singleLine="true"
+                    android:imeOptions="actionSearch"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Filters row -->
+        <LinearLayout
+            android:id="@+id/layoutFiltersNursingRef"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <!-- Categories chip -->
+            <LinearLayout
+                android:id="@+id/filterCategoryContainer"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="@drawable/filter_chip_background">
+
+                <TextView
+                    android:id="@+id/tvFilterCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All categories"
+                    android:textSize="14sp"
+                    android:textColor="@color/black"/>
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="4dp"
+                    android:src="@drawable/ic_chevron_down"/>
+            </LinearLayout>
+
+            <!-- Sources chip -->
+            <LinearLayout
+                android:id="@+id/filterSourceContainer"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:gravity="center_vertical"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:background="@drawable/filter_chip_background">
+
+                <TextView
+                    android:id="@+id/tvFilterSource"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All sources"
+                    android:textSize="14sp"
+                    android:textColor="@color/black"/>
+
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="4dp"
+                    android:src="@drawable/ic_chevron_down"/>
+            </LinearLayout>
+
+            <!-- Filter button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFilterNursingRef"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginStart="8dp"
+                android:text="Filter"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp"
+                app:iconTint="?attr/colorOnSurface"/>
+        </LinearLayout>
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNursingReferences"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+
+    </LinearLayout>
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

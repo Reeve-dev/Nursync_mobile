@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="75dp">
+
+        <!-- Page Title -->
+        <LinearLayout
+            android:id="@+id/menuChartings"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="?attr/selectableItemBackground">
+
+            <ImageView
+                android:id="@+id/iconChartings"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:padding="6dp"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/bg_icon_round"
+                android:src="@drawable/ic_clipboardcheck"
+                app:tint="#10B981" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nurse Dashboard"
+                android:fontFamily="sans-serif-medium"
+                android:textStyle="bold"
+                android:textSize="22sp"
+                android:textColor="#0F172A" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quick access to your patients, chartings, clinical guides, and teaching schedule."
+            android:textSize="13sp"
+            android:textColor="#64748B"
+            android:paddingBottom="8dp"/>
+        <!-- =======================
+             TOP STATS – CARDS ROW
+        ======================== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3"
+            android:paddingBottom="14dp">
+
+            <!-- Card 1 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:background="@drawable/dashboard_card_bg"
+                android:layout_marginEnd="6dp">
+
+                <TextView
+                    android:text="Active Patients in Chartings"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvActiveChartingPatients"
+                    android:text="3"
+                    android:textStyle="bold"
+                    android:textSize="26sp"
+                    android:layout_gravity="center"
+                    android:textColor="#16A34A"
+                    android:paddingTop="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:text="Across your current units and wards."
+                    android:textSize="11sp"
+                    android:textColor="#64748B"
+                    android:paddingTop="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Badge -->
+                <TextView
+                    android:text="CHARTINGS"
+                    android:textSize="10sp"
+                    android:paddingVertical="3dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/chip_greens"
+                    android:textColor="#15803D"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+            <!-- Card 2 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:background="@drawable/dashboard_card_bg"
+                android:layout_marginHorizontal="6dp">
+
+                <TextView
+                    android:text="Active Patients"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:paddingBottom="14dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvActivePatients"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingTop="6dp"
+                    android:text="2"
+                    android:textColor="#2563EB"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:text="Currently admitted and under your care."
+                    android:textSize="11sp"
+                    android:textColor="#64748B"
+                    android:paddingTop="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Badge -->
+                <TextView
+                    android:text="IN CARE"
+                    android:textSize="10sp"
+                    android:paddingVertical="3dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/chip_blue"
+                    android:textColor="#2563EB"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+
+            <!-- Card 3 -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:padding="14dp"
+                android:background="@drawable/dashboard_card_bg"
+                android:layout_marginStart="6dp">
+
+                <TextView
+                    android:text="Discharged Patients"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:paddingBottom="14dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/tvDischargedPatients"
+                    android:text="0"
+                    android:textStyle="bold"
+                    android:textSize="26sp"
+                    android:textColor="#DC2626"
+                    android:paddingTop="6dp"
+                    android:layout_gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:text="Recently discharged with completed chartings."
+                    android:textSize="11sp"
+                    android:textColor="#64748B"
+                    android:paddingTop="4dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+
+                <!-- Badge -->
+                <TextView
+                    android:text="RECENT"
+                    android:textSize="10sp"
+                    android:paddingVertical="3dp"
+                    android:paddingHorizontal="8dp"
+                    android:background="@drawable/chip_orange"
+                    android:textColor="#DC2626"
+                    android:layout_marginTop="6dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- =======================
+              QUICK ACTIONS
+        ======================== -->
+        <TextView
+            android:text="Quick Actions"
+            android:textColor="#0F172A"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:paddingTop="4dp"
+            android:paddingBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- =======================
+      QUICK ACTIONS — ALL VERTICAL
+ ======================= -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:dividerPadding="10dp">
+
+            <!-- Action 1: Open Chartings -->
+            <LinearLayout
+                android:id="@+id/btnOpenChartings"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/quick_action_bg"
+                android:paddingHorizontal="14dp"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:src="@drawable/ic_clipboard"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="10dp"
+                    app:tint="#16A34A" />
+
+                <TextView
+                    android:text="Open Patient &amp; Task (Chartings)"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Action 2: Open Procedure Guides -->
+            <LinearLayout
+                android:id="@+id/btnOpenProcedureGuides"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/quick_action_bg"
+                android:paddingHorizontal="14dp"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:src="@drawable/ic_procedureguide"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_marginEnd="10dp"
+                    app:tint="#2563EB" />
+
+                <TextView
+                    android:text="Open Procedure Guides"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Action 3: Open Drug Guide -->
+            <LinearLayout
+                android:id="@+id/btnOpenDrugGuides"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/quick_action_bg"
+                android:paddingHorizontal="14dp"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:src="@drawable/ic_drugguide"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginEnd="10dp"
+                    app:tint="#DC2626" />
+
+                <TextView
+                    android:text="Open Drug Guide"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Action 4: Emergency Protocols -->
+            <LinearLayout
+                android:id="@+id/btnEmergencyProtocol"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/quick_action_bg"
+                android:paddingHorizontal="14dp"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:src="@drawable/ic_warning"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginEnd="10dp"
+                    app:tint="#FDBA74" />
+
+                <TextView
+                    android:text="Emergency Protocols"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Action 5: Instructor Mode -->
+            <!-- Action 5: Instructor / Nurse Mode -->
+            <LinearLayout
+                android:id="@+id/btnInstructorMode"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/quick_action_bg"
+                android:paddingHorizontal="14dp">
+
+                <ImageView
+                    android:id="@+id/iconInstructorMode"
+                    android:src="@drawable/ic_profile"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_marginEnd="10dp"
+                    app:tint="#16A34A" />
+
+                <TextView
+                    android:id="@+id/tvInstructorModeLabel"
+                    android:text="Clinical Instructor Mode"
+                    android:textColor="#0F172A"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+        <!-- =======================
+         CORE CLINICAL MODULES – RV
+        ======================== -->
+        <!-- =======================
+     CORE CLINICAL MODULES (VERTICAL CARDS)
+======================== -->
+
+        <TextView
+            android:text="Core Clinical Modules"
+            android:textColor="#0F172A"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:paddingTop="20dp"
+            android:paddingBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:dividerPadding="10dp"
+            android:showDividers="none">
+
+            <!-- =========================
+                 Card 1: Patient & Task
+            ========================== -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardPatientTask"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="18dp"
+                app:strokeWidth="1dp">
+
+                <!-- card interior stays the same -->
+
+                <LinearLayout
+                    android:padding="16dp"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- Header -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_clipboard"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:padding="6dp"
+                            android:background="@drawable/bg_icon_soft"
+                            app:tint="#0F172A"
+                            android:layout_marginEnd="6dp" />
+
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Patient &amp; Task"
+                                android:textStyle="bold"
+                                android:textSize="14sp"
+                                android:textColor="#0F172A" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Chartings"
+                                android:textSize="11sp"
+                                android:textColor="#94A3B8" />
+                        </LinearLayout>
+
+                        <!-- Badge -->
+                        <TextView
+                            android:id="@+id/badgePatientTask"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="2 active patients"
+                            android:textSize="12sp"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:textColor="#16A34A"
+                            android:background="@drawable/chip_greens" />
+                    </LinearLayout>
+
+                    <!-- Description -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="Access Nurse’s Notes, Vital Signs, I&amp;O, MAR, NCP, and other core chartings in one place."
+                        android:textSize="12sp"
+                        android:textColor="#64748B"
+                        android:paddingTop="8dp" />
+
+                    <!-- Meta -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="10dp">
+
+                        <ImageView
+                            android:src="@drawable/ic_heart"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            app:tint="#16A34A"
+                            android:layout_marginEnd="4dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Latest: 1 new note today     "
+                            android:textSize="11sp"
+                            android:textColor="#94A3B8" />
+                        <ImageView
+                            android:src="@drawable/ic_building"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            app:tint="#94A3B8"
+                            android:layout_marginEnd="4dp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Mixed wards"
+                            android:textSize="11sp"
+                            android:textColor="#94A3B8"
+                            android:layout_marginStart="8dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+
+            <!-- =========================
+                 Card 2: Procedure Guides
+            ========================== -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardProcedureGuides"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="18dp"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:padding="16dp"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- Header -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_procedureguide"
+                            android:layout_width="28dp"
+                            android:layout_height="28dp"
+                            android:padding="6dp"
+                            android:background="@drawable/bg_icon_soft"
+                            app:tint="#0F172A"
+                            android:layout_marginEnd="6dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Procedure Guides"
+                                android:textStyle="bold"
+                                android:textSize="14sp"
+                                android:textColor="#0F172A" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Skills &amp; Checklists"
+                                android:textSize="11sp"
+                                android:textColor="#94A3B8" />
+                        </LinearLayout>
+
+                        <!-- Badge -->
+                        <TextView
+                            android:id="@+id/badgeProcedureGuides"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="26 procedures"
+                            android:textSize="12sp"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:textColor="#2563EB"
+                            android:background="@drawable/chip_blue" />
+                    </LinearLayout>
+
+                    <!-- Description -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="Step-by-step guides with hazards, PPE, and videos to support clinical teaching and simulations."
+                        android:textSize="12sp"
+                        android:textColor="#64748B"
+                        android:paddingTop="8dp" />
+
+                    <!-- Meta Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:paddingTop="10dp">
+                        <ImageView
+                            android:src="@drawable/ic_calendar"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            app:tint="#94A3B8"
+                            android:layout_marginEnd="4dp" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Recently updated this week     "
+                            android:textSize="11sp"
+                            android:textColor="#64748B" />
+                        <ImageView
+                            android:src="@drawable/ic_check"
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            app:tint="#16A34A" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Ready for return demos"
+                            android:textSize="11sp"
+                            android:textColor="#64748B"
+                            android:layout_marginStart="10dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+
+
+            <!-- =========================
+                 Card 3: Drug & Emergency
+            ========================== -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardDrugEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="18dp"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:padding="16dp"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!-- Header -->
+                    <LinearLayout
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:src="@drawable/ic_drugguide"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:padding="6dp"
+                            android:background="@drawable/bg_icon_soft"
+                            app:tint="#0F172A"
+                            android:layout_marginEnd="6dp" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_weight="1"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="Drug &amp; Emergency"
+                                android:textStyle="bold"
+                                android:textSize="14sp"
+                                android:textColor="#0F172A" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent"
+                                android:text="References"
+                                android:textSize="11sp"
+                                android:textColor="#94A3B8" />
+                        </LinearLayout>
+
+                        <!-- Badge -->
+                        <TextView
+                            android:id="@+id/badgeDrugEmergency"
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="MIMS-style + protocols"
+                            android:textSize="12sp"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            android:textColor="#DC2626"
+                            android:background="@drawable/chip_orange" />
+                    </LinearLayout>
+
+                    <!-- Description -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:text="Quickly look up drugs, check allergies, and open emergency protocols for critical scenarios."
+                        android:textSize="12sp"
+                        android:textColor="#64748B"
+                        android:paddingTop="8dp" />
+
+                    <!-- Meta Row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal"
+                        android:paddingTop="10dp">
+
+
+                        <ImageView
+                            android:src="@drawable/ic_alert"
+                            android:layout_width="22dp"
+                            android:layout_height="22dp"
+                            android:layout_marginRight="5dp"
+                            app:tint="#DC2626" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Emergency algorithms"
+                            android:textSize="11sp"
+                            android:textColor="#64748B"
+                            android:layout_marginRight="10dp"/>
+
+                        <ImageView
+                            android:src="@drawable/ic_bookopen"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            app:tint="#2563EB"
+                            android:layout_marginRight="5dp"/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="match_parent"
+                            android:text="Integrated with teaching"
+                            android:textSize="11sp"
+                            android:textColor="#64748B" />
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+</ScrollView>

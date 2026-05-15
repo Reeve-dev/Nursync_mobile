@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardUseCompatPadding="true"
+    app:cardCornerRadius="18dp"
+    app:strokeColor="#E5E7EB"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITLE + ALERT ICON -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvEpTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Protocol Title"
+                android:textColor="#0F172A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/ivEpIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_icon_red"
+                android:padding="6dp"
+                app:tint="#DC2626"
+                android:src="@drawable/ic_alert" />
+        </LinearLayout>
+
+        <!-- SUMMARY -->
+        <TextView
+            android:id="@+id/tvEpSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Short summary goes here."
+            android:textColor="#1F2937"
+            android:textSize="13sp" />
+
+        <!-- CATEGORY, SEVERITY -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/chipCategory"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="4dp"
+                android:background="@drawable/bg_ep_chip_neutral"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_layers"
+                    app:tint="#2563EB" />
+
+                <TextView
+                    android:id="@+id/tvEpCategoryChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="Respiratory"
+                    android:textColor="#1D4ED8"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/chipSeverity"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginStart="6dp"
+                android:padding="4dp"
+                android:background="@drawable/bg_ep_severity_critical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_heart"
+                    app:tint="#B91C1C" />
+
+                <TextView
+                    android:id="@+id/tvEpSeverityChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="Critical"
+                    android:textColor="#B91C1C"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- STATUS + WARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/chipStatus"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="4dp"
+                android:background="@drawable/bg_ep_status_published"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/tvEpStatusChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Published"
+                    android:textColor="#15803D"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/chipWard"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginStart="6dp"
+                android:padding="4dp"
+                android:background="@drawable/bg_ep_chip_neutral"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:src="@drawable/ic_factory"
+                    app:tint="#0F766E" />
+
+                <TextView
+                    android:id="@+id/tvEpWardChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="4dp"
+                    android:text="ICU"
+                    android:textColor="#0F766E"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- META -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvEpViews"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="0 views"
+                android:textSize="11sp"
+                android:textColor="#6B7280"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tvEpUpdated"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Updated 1h ago"
+                android:textSize="11sp"
+                android:textColor="#6B7280" />
+        </LinearLayout>
+
+        <!-- DIVIDER -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="10dp"
+            android:background="#E5E7EB" />
+
+        <!-- FOOTER: ACTION BUTTONS -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <!-- VIEW BUTTON (blue outline) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEpView"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="View"
+                android:textSize="13sp"
+                android:textColor="#1D4ED8"
+                app:strokeColor="#93C5FD"
+                app:strokeWidth="1dp"
+                app:cornerRadius="50dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp" />
+
+            <!-- EDIT BUTTON (yellow outline) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEpEdit"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="10dp"
+                android:text="Edit"
+                android:textSize="13sp"
+                android:textColor="#B45309"
+                app:strokeColor="#FACC15"
+                app:strokeWidth="1dp"
+                app:cornerRadius="50dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp" />
+
+            <!-- ARCHIVE BUTTON (red outline) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEpArchive"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginStart="10dp"
+                android:text="Archive"
+                android:textSize="13sp"
+                android:textColor="#DC2626"
+                app:strokeColor="#FCA5A5"
+                app:strokeWidth="1dp"
+                app:cornerRadius="50dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

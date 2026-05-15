@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardUseCompatPadding="true"
+    app:cardCornerRadius="18dp"
+    app:strokeColor="#E5E7EB"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Top row: title + alert icon -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvEpTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Code Blue – Adult Cardiac Arrest"
+                android:textColor="#0F172A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- small alert icon on the right -->
+            <ImageView
+                android:id="@+id/ivEpIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="@drawable/bg_icon_red"
+                android:padding="6dp"
+                app:tint="#DC2626"
+                android:src="@drawable/ic_alert" />
+        </LinearLayout>
+
+        <!-- Summary text (one line like in web) -->
+        <TextView
+            android:id="@+id/tvEpSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Standard resuscitation protocol for unresponsive adult patient in cardiac arrest."
+            android:textColor="#1F2937"
+            android:textSize="13sp" />
+
+
+        <!-- Chips wrapper -->
+        <LinearLayout
+            android:id="@+id/layoutEpChips"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp">
+
+            <!-- ========================= -->
+            <!-- FIRST ROW: Category + Severity -->
+            <!-- ========================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- CATEGORY CHIP -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_ep_chip_neutral"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_layers"
+                        app:tint="#1D4ED8" />
+
+                    <TextView
+                        android:id="@+id/tvEpCategoryChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="Cardiac"
+                        android:textSize="12sp"
+                        android:textColor="#0369A1" />
+                </LinearLayout>
+
+                <!-- SEVERITY CHIP -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_ep_severity_critical"
+                    android:layout_marginStart="6dp"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_heart"
+                        app:tint="#B91C1C" />
+
+                    <TextView
+                        android:id="@+id/tvEpSeverityChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="Critical"
+                        android:textSize="12sp"
+                        android:textColor="#B91C1C" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ========================= -->
+            <!-- SECOND ROW: Status + Ward -->
+            <!-- ========================= -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <!-- STATUS CHIP -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/bg_ep_status_published"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <TextView
+                        android:id="@+id/tvEpStatusChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Published"
+                        android:textSize="12sp"
+                        android:textColor="#15803D" />
+                </LinearLayout>
+
+                <!-- WARD CHIP -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="6dp"
+                    android:background="@drawable/bg_ep_chip_neutral"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="4dp">
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_factory"
+                        app:tint="#0F766E" />
+
+                    <TextView
+                        android:id="@+id/tvEpWardChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="4dp"
+                        android:text="ICU"
+                        android:textSize="12sp"
+                        android:textColor="#0F766E" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+        <!-- Meta row: views + updated -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvEpViews"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="62 views"
+                android:textColor="#6B7280"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvEpUpdated"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Updated 19 minutes ago"
+                android:textColor="#6B7280"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- Divider line (like subtle horizontal rule) -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0.5dp"
+            android:layout_marginTop="10dp"
+            android:background="#E5E7EB" />
+
+        <!-- Footer row: note + buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvEpFooterNote"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="For learning &amp; review only"
+                android:textColor="#9CA3AF"
+                android:visibility="gone"
+                android:textSize="11sp" />
+
+            <!-- Open Guide (Outlined Button) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEpOpen"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:minHeight="38dp"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="Open Guide"
+                android:textSize="13sp"
+                android:textColor="#1E293B"
+                app:strokeColor="#CBD5E1"
+                app:strokeWidth="1dp"
+                app:cornerRadius="50dp"
+                app:iconPadding="6dp"
+                app:rippleColor="#E2E8F0"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+            <!-- Practice with your CI (Text Button with subtle gray icon) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEpPractice"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="212dp"
+                android:layout_height="38dp"
+                android:layout_marginStart="20dp"
+                android:minHeight="38dp"
+                android:paddingStart="0dp"
+                android:paddingEnd="0dp"
+                android:text="Practice with your CI"
+                android:textColor="#64748B"
+                android:textSize="9sp"
+                app:icon="@drawable/ic_procedureguide"
+                app:iconGravity="textStart"
+                app:iconPadding="6dp"
+                app:iconTint="#64748B"
+                app:rippleColor="#E2E8F0" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

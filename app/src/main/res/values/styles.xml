@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Toolbar Style (Material 3) ===== -->
+    <style name="Widget.App.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="android:elevation">4dp</item>
+        <item name="titleCentered">true</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="shapeAppearance">@style/Shape.Radius.Large</item>
+    </style>
+
+    <!-- Rounded rectangle like your tab_indicator_u18 -->
+    <style name="ShapeOverlay.Nursync.Rect12">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Theme.NurSync.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Widget.Nursync.BottomNav.ActiveIndicator.Green">
+        <item name="shapeAppearanceOverlay">@style/ShapeOverlay.Nursync.Rect12</item>
+        <item name="android:color">@color/tab_green_700</item>
+        <item name="android:alpha">0.16</item>
+    </style>
+
+    <style name="Widget.Nursync.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.Nursync.BottomNav.ActiveIndicator.Green</item>
+        <item name="itemIconTint">@color/bottom_nav_item_colors</item>
+        <item name="itemTextColor">@color/bottom_nav_item_colors</item>
+        <item name="itemRippleColor">@color/tab_green_700</item>
+        <item name="android:background">?attr/colorSurface</item>
+        <item name="itemIconSize">24dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="android:elevation">8dp</item>
+    </style>
+
+    <!-- Simple aliases -->
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Nursync.BottomNavigationView" />
+    <style name="Widget.Nursync.BottomNav" parent="Widget.Nursync.BottomNavigationView" />
+
+    <!-- ===== Shapes / Overlays ===== -->
+    <!-- Generic overlay some views might reference -->
+    <style name="ShapeAppearanceOverlay">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <!-- Your app-specific overlays -->
+    <style name="ShapeAppearanceOverlay.Nursync">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.Nursync.Pill">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <!-- (Legacy naming you already used) -->
+    <style name="ShapeOverlay.Nursync">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeOverlay.Nursync.RadiusLarge">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Simple shapes used in a few places -->
+    <style name="Shape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="Shape.Radius">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Shape.Radius.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Also expose generic "ShapeOverlay" (some libs/layouts use it) -->
+    <style name="ShapeOverlay">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeOverlay.RadiusLarge" parent="@style/ShapeOverlay">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- ===== Drawer / Misc ===== -->
+    <style name="NavigationDrawerStyle">
+        <item name="android:itemBackground">@drawable/nav_item_background</item>
+        <item name="android:listDivider">@null</item>
+    </style>
+
+    <style name="FragmentText">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textAlignment">center</item>
+        <item name="android:layout_gravity">center</item>
+    </style>
+
+    <!-- ===== Dialog Overlay ===== -->
+    <style name="ThemeOverlay.Nursync.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/Shape.Radius.Large</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/TextAppearance.Nursync.DialogTitle</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/TextAppearance.Nursync.DialogBody</item>
+    </style>
+
+    <style name="TextAppearance.Nursync.DialogTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textAlignment">center</item>
+        <item name="android:gravity">center_horizontal</item>
+    </style>
+
+    <style name="TextAppearance.Nursync.DialogBody" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textAlignment">center</item>
+        <item name="android:gravity">center_horizontal</item>
+    </style>
+
+    <!-- ===== Legacy Ebook Styles ===== -->
+    <style name="EbookCardStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:textColor">#000000</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:layout_marginBottom">10dp</item>
+        <item name="android:backgroundTint">#FFFFFF</item>
+        <item name="android:elevation">4dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="EbookItemContainer">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <style name="ButtonStyle">
+        <item name="android:textColor">@color/buttonTextColor</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+    </style>
+
+    <style name="ButtonActiveState">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ButtonInactiveState">
+        <item name="android:textColor">@android:color/black</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextAppearance.Nav.Subheader" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.03</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="U18ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="U18ToolbarSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/explanation_background</item>
+    </style>
+
+    <style name="U18TabText" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- ========= App Theme ========= -->
+    <style name="Theme.NurSync" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Core color definitions (light/dark adaptive) -->
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+
+        <!-- Component styles -->
+        <item name="materialButtonOutlinedStyle">@style/NurSync.OutlinedButton</item>
+
+        <!-- Optional: typography or custom shape style -->
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Material3.BodyLarge</item>
+    </style>
+
+    <style name="NurSync.OutlinedButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/u18_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/u18_outline</item>
+        <item name="iconTint">@color/u18_outline</item>
+        <item name="rippleColor">@color/u18_ripple</item>
+    </style>
+
+    <style name="TextLabelCell">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#666</item>
+    </style>
+
+    <style name="TextValueCell">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#222</item>
+    </style>
+
+    <!-- ========= Resource Card & Text Styles ========= -->
+    <!-- IMPORTANT: CardView parent must be MaterialComponents (MDC) -->
+    <style name="Widget.NurSync.ResourceCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">#14000000</item>
+        <item name="cardBackgroundColor">@android:color/white</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="TextAppearance.NurSync.ResourceTitle" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">2</item>
+    </style>
+
+    <style name="TextAppearance.NurSync.ResourceMeta" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#666666</item>
+    </style>
+
+    <style name="TextAppearance.NurSync.ResourceBadge" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+
+    <!-- ========= Action Buttons ========= -->
+    <!-- ShapeableImageView is in MDC, so keep a MaterialComponents parent -->
+    <style name="Widget.NurSync.ActionButton" parent="Widget.MaterialComponents.ShapeableImageView">
+        <item name="android:layout_width">40dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:background">@drawable/bg_action_u18</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Nursync.Pill</item>
+    </style>
+
+    <!--Calendar-->
+    <style name="NurSync.Week">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">#8892a6</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- App theme used by AndroidManifest: @style/NurSync -->
+    <style name="NurSync" parent="Theme.NurSync">
+        <!-- Optional tweaks -->
+        <item name="materialAlertDialogTheme">@style/NurSync.Dialog</item>
+    </style>
+
+    <!-- Material dialog overlay used by MaterialAlertDialogBuilder -->
+    <style name="NurSync.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog" />
+
+    <style name="NurSync.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <!-- shape/size -->
+        <item name="chipMinHeight">32dp</item>
+        <item name="chipCornerRadius">16dp</item>
+        <item name="chipStartPadding">12dp</item>
+        <item name="chipEndPadding">12dp</item>
+        <item name="textStartPadding">0dp</item>
+        <item name="textEndPadding">0dp</item>
+
+        <!-- idle look -->
+        <item name="chipBackgroundColor">@color/nursync_chip_bg</item>
+        <item name="chipStrokeColor">@color/nursync_chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/nursync_chip_text</item>
+
+        <!-- no icons, clean pills -->
+        <item name="chipIconVisible">false</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="closeIconVisible">false</item>
+
+        <!-- ripple -->
+        <item name="rippleColor">@color/tab_green_700</item>
+    </style>
+
+    <style name="NurSync.DynamicButton" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/button_background_tint</item>
+        <item name="android:textColor">@color/button_text_tint</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+
+</resources>

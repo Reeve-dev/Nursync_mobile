@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cardRleHeader"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp">
+
+    <!-- Big title (keep or hide in code as needed) -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RLE Duty"
+        android:textStyle="bold"
+        android:textSize="25sp"
+        android:textColor="?attr/colorOnSurface"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp" />
+
+    <!-- Line 1 -->
+    <TextView
+        android:id="@+id/tvHeader1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RLE schedules by Amparo M. Angeles for CHNN211"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:textColor="?attr/colorOnSurface"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:layout_marginBottom="2dp" />
+
+    <!-- Line 2 -->
+    <TextView
+        android:id="@+id/tvHeader2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="— Community Health Nursing 1  •  BSN 2-Y2-7  •  Second Semester  •  SY: 2025-2026"
+        android:textSize="12sp"
+        android:textColor="?attr/colorOnSurfaceVariant"
+        android:maxLines="3"
+        android:ellipsize="end" />
+</LinearLayout>

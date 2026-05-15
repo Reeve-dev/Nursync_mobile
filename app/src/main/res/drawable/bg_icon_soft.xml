@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Very soft gray/blue background (matches screenshot) -->
+    <solid android:color="#F8FAFC"/> <!-- Slate-50 -->
+</shape>

@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#66000000"
+    android:paddingTop="75dp">
+
+    <!-- CENTERED MODAL -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="22dp"
+        android:layout_gravity="center"
+        app:cardCornerRadius="18dp"
+        app:cardUseCompatPadding="true"
+        app:strokeWidth="1dp"
+        app:strokeColor="?attr/colorOutline"
+        app:cardBackgroundColor="?attr/colorSurface">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- HEADER -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/txtHeader"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="New Patient Assessment"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <ImageButton
+
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:background="@android:color/transparent"
+                        android:padding="4dp"
+                        android:visibility="gone"
+                        android:contentDescription="Close"
+                        android:src="@android:drawable/ic_menu_close_clear_cancel"
+                        app:tint="?attr/colorOnSurfaceVariant" />
+                </LinearLayout>
+
+                <!-- ================================================= -->
+                <!-- ASSESSED AT + ASSESSMENT TYPE                     -->
+                <!-- ================================================= -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="20dp"
+                    android:weightSum="2">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="18dp"
+                        android:text="Assessed At *"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:layout_marginRight="77dp"
+                        android:textSize="13sp" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:layout_marginTop="18dp"
+                        android:text="Assessment Type"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="6dp"
+                    android:weightSum="2">
+
+
+                    <!-- Assessed At -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilAssessedAt"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Assessed At *">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/inputAssessedAt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="true" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Space android:layout_width="12dp" android:layout_height="match_parent" />
+
+                    <!-- Assessment Type -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/tilAssessmentType"
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Assessment Type"
+                        app:endIconMode="dropdown_menu">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/inputAssessmentType"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:inputType="none"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="16sp" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <!-- ================================================= -->
+                <!-- CHIEF COMPLAINT                                    -->
+                <!-- ================================================= -->
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="Chief Complaint"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilChiefComplaint"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputChiefComplaint"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="e.g., 'Masakit po dibidib ko' radiating to arm"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- SUBJECTIVE -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Subjective"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilSubjective"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputSubjective"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- OBJECTIVE -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Objective"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilObjective"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputObjective"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- ASSESSMENT -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Assessment"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilAssessment"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputAssessment"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- PLAN -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Plan"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilPlan"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputPlan"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="3"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- NOTES -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Notes (Optional)"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilNotes"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inputNotes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minLines="2"
+                        android:inputType="textCapSentences|textMultiLine" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- ================================================= -->
+                <!-- ASSESSMENT HELPER PANEL                           -->
+                <!-- ================================================= -->
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardHelperPanel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp"
+                    android:padding="16dp"
+                    app:cardCornerRadius="14dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="#D1D5DB"
+                    app:cardBackgroundColor="#F9FAFB">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Assessment Helper Panel"
+                            android:textStyle="bold"
+                            android:textSize="14sp"
+                            android:textColor="#111827" />
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Insert structured patterns for objective, assessment, and plan."
+                            android:textSize="12sp"
+                            android:textColor="#6B7280" />
+
+
+                        <!-- ===================================== -->
+                        <!-- OBJECTIVE PATTERNS -->
+                        <!-- ===================================== -->
+
+                        <TextView
+                            android:layout_marginTop="14dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Objective Patterns"
+                            android:textColor="#374151"
+                            android:textStyle="bold"
+                            android:textSize="12sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="6dp">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnObjInitialHeadToToe"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Initial / head-to-toe"
+                                android:textSize="12sp"
+                                android:textAllCaps="false"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:icon="@drawable/ic_profile"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+
+                            <Space android:layout_width="8dp" android:layout_height="match_parent" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnObjFocusedResp"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Focused respiratory"
+                                android:textAllCaps="false"
+                                android:textSize="12sp"
+                                app:icon="@drawable/ic_lungs"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnObjFluidSnapshot"
+                            style="@style/Widget.Material3.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Fluid / I&amp;O snapshot"
+                            android:textAllCaps="false"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="10dp"
+                            android:textColor="?attr/colorOnSurface"
+                            android:textSize="12sp"
+                            app:icon="@drawable/ic_water_drop"
+                            app:iconTint="?attr/colorOnSurface"
+                            app:iconGravity="textStart"
+                            app:iconPadding="6dp" />
+
+
+                        <!-- ===================================== -->
+                        <!-- ASSESSMENT IMPRESSIONS -->
+                        <!-- ===================================== -->
+
+                        <TextView
+                            android:layout_marginTop="14dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Assessment Impressions"
+                            android:textColor="#374151"
+                            android:textStyle="bold"
+                            android:textSize="12sp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="6dp">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnAssessStable"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Hemodynamically stable"
+                                android:textAllCaps="false"
+                                android:textSize="12sp"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:icon="@drawable/ic_shield"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+
+                            <Space android:layout_width="8dp" android:layout_height="match_parent" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnAssessPain"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Pain-related"
+                                android:textAllCaps="false"
+                                android:textSize="12sp"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:icon="@drawable/ic_heartrate"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnAssessRisk"
+                            style="@style/Widget.Material3.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="At risk (falls / aspiration)"
+                            android:textAllCaps="false"
+                            android:textSize="12sp"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="10dp"
+                            android:textColor="?attr/colorOnSurface"
+                            app:icon="@drawable/ic_warning"
+                            app:iconTint="?attr/colorOnSurface"
+                            app:iconGravity="textStart"
+                            app:iconPadding="6dp" />
+
+
+                        <!-- ===================================== -->
+                        <!-- PLAN PATTERNS -->
+                        <!-- ===================================== -->
+
+                        <TextView
+                            android:layout_marginTop="14dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Plan Patterns"
+                            android:textColor="#374151"
+                            android:textStyle="bold"
+                            android:textSize="12sp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:layout_marginTop="6dp">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPlanDiagnostics"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Diagnostics / monitoring"
+                                android:textSize="12sp"
+                                android:textAllCaps="false"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:icon="@drawable/ic_eraser"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+
+                            <Space android:layout_width="8dp" android:layout_height="match_parent" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnPlanMeds"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Meds &amp; pain control"
+                                android:textSize="12sp"
+                                android:textAllCaps="false"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                android:textColor="?attr/colorOnSurface"
+                                app:icon="@drawable/ic_drugguide"
+                                app:iconTint="?attr/colorOnSurface"
+                                app:iconGravity="textStart"
+                                app:iconPadding="6dp" />
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnPlanTeaching"
+                            style="@style/Widget.Material3.Button.OutlinedButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:text="Teaching &amp; follow-up"
+                            android:textAllCaps="false"
+                            android:textSize="12sp"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="10dp"
+                            android:textColor="?attr/colorOnSurface"
+                            app:icon="@drawable/ic_bookopen"
+                            app:iconTint="?attr/colorOnSurface"
+                            app:iconGravity="textStart"
+                            app:iconPadding="6dp" />
+                        <TextView
+                            android:layout_marginTop="14dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="#6B7280"
+                            android:text="Fill in actual values using results from Vitals (incl. BMI/BSA), I&amp;O, MAR, and IV calculators, then adjust these templates to match the patient’s condition."
+                            android:textStyle="bold"
+                            android:textSize="12sp" />
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- ================================================= -->
+                <!-- ACTION BUTTONS                                     -->
+                <!-- ================================================= -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="end"
+                    android:layout_marginTop="24dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnCancel"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Cancel"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#E5E7EB"
+                        app:strokeWidth="1dp"
+                        app:cornerRadius="10dp"
+                        android:textColor="?attr/colorOnSurface" />
+
+                    <Space android:layout_width="12dp" android:layout_height="match_parent" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSave"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Save"
+                        android:textAllCaps="false"
+                        android:backgroundTint="#16A34A"
+                        android:textColor="@android:color/white"
+                        app:cornerRadius="10dp"/>
+                </LinearLayout>
+
+                <!-- PROGRESS BAR -->
+                <ProgressBar
+                    android:id="@+id/progressSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="12dp"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- ===== Main section label ===== -->
+    <item
+        android:id="@+id/section_menu"
+        android:title="@string/menu_label">
+        <menu>
+
+            <item
+                android:id="@+id/nav_dashboard"
+                android:icon="@drawable/ic_main_dashboard"
+                android:title="@string/dashboard"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_PatientTask"
+                android:icon="@drawable/ic_clipboard"
+                android:title="@string/PatientTask"
+                android:checkable="true" />
+            <item
+                android:id="@+id/nav_procedureguide"
+                android:icon="@drawable/ic_procedureguide"
+                android:title="@string/procedure_guide"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_drugguide"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/drug_guide"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_emergencyprotocols"
+                android:icon="@drawable/ic_alert"
+                android:title="@string/SN_Emergency"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_Nursingreferences"
+                android:icon="@drawable/ic_bookopen"
+                android:title="@string/NursingReferences"
+                android:checkable="true" />
+
+
+        </menu>
+    </item>
+
+
+
+    <!-- ===== Account section label ===== -->
+    <item
+        android:id="@+id/section_account"
+        android:title="@string/account_label"
+
+        >
+        <menu>
+            <item
+                android:id="@+id/nav_profile"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/profile"
+                android:checkable="true" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/logout"
+                app:iconTint="@color/red_600"
+                android:checkable="true" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/nav_switch_mode"
+        android:title="Switch to Instructor mode" />
+
+
+</menu>

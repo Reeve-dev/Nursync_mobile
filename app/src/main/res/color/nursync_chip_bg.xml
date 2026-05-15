@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- selected: soft fill -->
+    <item android:state_checked="true"
+        android:color="?attr/colorPrimaryContainer"/>
+    <!-- idle: transparent to let card surface show -->
+    <item android:color="@android:color/transparent"/>
+</selector>

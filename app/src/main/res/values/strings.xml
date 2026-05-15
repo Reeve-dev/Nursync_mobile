@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">Nursync</string>
+
+    <!--CI-->
+
+
+
+
+    <!--Navigation burger -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="api_base_url">https://nursync.online/</string>
+
+    <string name="select_nurse_type">Select nurse type</string>
+    <!-- Navigation Items -->
+    <string name="Courses">Courses</string>
+    <string name="AvailableCourses">Available Courses</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="download">Download</string>
+    <string name="open">Open</string>
+    <string name="expand">Expand</string>
+    <string name="info">Info</string>
+    <string name="resource">Ordered dose</string>
+
+    <string name="announcement">Announcement</string>
+
+    <string name="ebooks">Ebooks</string>
+    <string name="casestudies">Case Studies</string>
+    <string name="files">Files</string>
+
+    <string name="PatientTask">Patient and Task</string>
+    <string name="charts">Chartings</string>
+    <string name="drug_guide">Drug Guide</string>
+    <string name="NursingReferences">Nursing References</string>
+    <string name="equipment">Equipment Guides</string>
+    <string name="procedure_guide">Procedure Guides</string>
+    <string name="myClinicalExperience">My Clinical Experience</string>
+    <string name="calculators">Calculators</string>
+
+    <string name="profile">Profile Settings</string>
+    <string name="logout">Logout</string>
+    <string name="account_label">Account</string>
+    <string name="menu_label">Menu</string>
+    <string name="empty">Empty</string>
+    <string name="u18_week_fmt">Week %1$d</string>
+    <string name="u18_week_none">No week</string>
+
+    <!-- Fragment Content -->
+    <string name="dashboard_fragment_content">Dashboard Data Goes Here</string>
+    <string name="profile_fragment_content">User Profile Information</string>
+    <string name="announcement_fragment_content">Announcements will appear here</string>
+    <string name="courses_fragment_content">Your courses will appear here</string>
+    <string name="ebooks_fragment_content">Your ebooks will appear here</string>
+    <string name="casestudies_fragment_content">Case studies content</string>
+    <string name="schedule_fragment_content">Your schedule</string>
+    <string name="groups_fragment_content">Group discussions</string>
+    <string name="files_fragment_content">Shared files</string>
+    <string name="charts_fragment_content">Performance charts</string>
+    <string name="nclex_fragment_content">NCLEX/PNLE test materials</string>
+    <string name="account_settings">Account Settings</string>
+    <string name="choose_file">Choose file</string>
+    <string name="no_file_chosen">No file chosen</string>
+    <string name="email">Email</string>
+    <string name="mobile">Mobile number</string>
+    <string name="username">Username</string>
+    <string name="Current_password">Current Password</string>
+    <string name="New_password">New Password</string>
+    <string name="studID">Faculty ID</string>
+    <string name="Confirm_password">Confirm Password</string>
+    <string name="leave_blank_to_keep_current">Leave blank to keep current</string>
+    <string name="save_changes">Save Changes</string>
+    <!-- Toast Messages -->
+    <string name="logout_message">Logging out...</string>
+    <string name="menu_item_selected">%1$s selected</string>
+    <!-- Header Strings -->
+    <string name="header_title">My App</string>
+    <string name="header_email">user@example.com</string>
+
+
+    <!--Case Studies Eto-->
+
+    <string name="introductionEditText">Introduction</string>
+    <string name="patientAliasEditText">patient</string>
+    <string name="ageEditText">Enter your age</string>
+
+    <string name="genderEditText">Gender</string>
+    <string name="dateOfAdmissionEditText">Date of Admission</string>
+    <string name="healthPatternsEditText">Health Patterns</string>
+    <string name="anatomyPhysiologyEditText">Anatomy and Physiology</string>
+    <string name="labExamsEditText">Lab Exams</string>
+    <string name="drugStudyEditText">Drugs Study</string>
+    <string name="boldButton">B</string>
+    <string name="italicButton">I</string>
+    <string name="underlineButton">U</string>
+    <string name="imageButton">image</string>
+    <string name="submitButton">Submit</string>
+    <string name="notifications">Notification</string>
+    <string name="search">Search</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <!--Profile-->
+
+    <string name="choose_image_profile">Choose Profile Image</string>
+
+
+
+    <!--People Search -->
+    <string name="search_students">Search students…</string>
+    <string name="role_all">All roles</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="role_student">Student</string>
+
+
+
+
+
+
+
+    <!--SN-->
+    <string name="SN_menu_label">Menu</string>
+    <string name="SN_profile">Profile Settings</string>
+    <string name="SN_logout">Logout</string>
+    <string name="SN_account_label">Account</string>
+    <string name="SN_return_demo">Return Demo Procedures</string>
+    <string name="SN_References">Nursing References</string>
+
+    <string name="SN_clinical_knowledge">Clinical Knowledge</string>
+    <string name="SN_Emergency">Emergency Protocols</string>
+    <string name="SN_Drug_guide">Drug Guide</string>
+
+    <string name="SN_SkillsAssessment">Skills &amp; Assessment</string>
+    <string name="SN_AssessmentGuides">Assessment Guides</string>
+    <string name="SN_Skill_Mastery_Checklists">Skill Mastery Checklists</string>
+    <string name="SN_Ward_Orientation">Ward Orientation</string>
+    <string name="SN_Compentency_Requirements">Competency Requirements</string>
+
+
+
+
+</resources>

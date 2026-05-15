@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#66000000"
+    android:paddingTop="75dp">
+
+    <!-- Modal Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="24dp"
+        app:cardCornerRadius="18dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/txtTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="New Nurse’s Note"
+                    android:textColor="#111827"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <ImageButton
+                    android:id="@+id/btnClose"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="@android:color/transparent"
+                    android:src="@android:drawable/ic_menu_close_clear_cancel"
+                    android:visibility="gone"
+                    android:padding="6dp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:background="#E5E7EB" />
+
+            <!-- Scrollable Content -->
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:layout_marginTop="12dp"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:cardCornerRadius="16dp"
+                        app:strokeColor="#D1D5DB"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <!-- Logged At -->
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Logged At *"
+                                android:textColor="#4B5563"
+                                android:textSize="12sp" />
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                app:endIconMode="custom"
+                                app:endIconDrawable="@drawable/ic_calendar_resize">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/etLoggedAt"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:focusable="false"
+                                    android:clickable="true"
+                                    android:hint="mm/dd/yyyy --:-- --" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                            <!-- Status & Type -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="12dp"
+                                android:weightSum="2">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Status"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <Spinner
+                                        android:id="@+id/spinnerStatus"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="40dp" />
+                                </LinearLayout>
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Note Type"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <Spinner
+                                        android:id="@+id/spinnerType"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="40dp" />
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- S + O -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="12dp"
+                                android:weightSum="2">
+
+                                <!-- S -->
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Subjective (S)"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <com.google.android.material.textfield.TextInputLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content">
+
+                                        <com.google.android.material.textfield.TextInputEditText
+                                            android:id="@+id/etSubjective"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:minLines="2"
+                                            android:gravity="top"
+                                            android:inputType="textMultiLine" />
+                                    </com.google.android.material.textfield.TextInputLayout>
+                                </LinearLayout>
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <!-- O -->
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Objective (O)"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <com.google.android.material.textfield.TextInputLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content">
+
+                                        <com.google.android.material.textfield.TextInputEditText
+                                            android:id="@+id/etObjective"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:minLines="2"
+                                            android:gravity="top"
+                                            android:inputType="textMultiLine" />
+                                    </com.google.android.material.textfield.TextInputLayout>
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- A + P -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:layout_marginTop="12dp"
+                                android:weightSum="2">
+
+                                <!-- A -->
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Assessment (A)"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <com.google.android.material.textfield.TextInputLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content">
+
+                                        <com.google.android.material.textfield.TextInputEditText
+                                            android:id="@+id/etAssessment"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:minLines="2"
+                                            android:gravity="top"
+                                            android:inputType="textMultiLine" />
+                                    </com.google.android.material.textfield.TextInputLayout>
+                                </LinearLayout>
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <!-- P -->
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_height="match_parent"
+                                        android:layout_width="wrap_content"
+                                        android:text="Plan (P)"
+                                        android:textColor="#4B5563"
+                                        android:textSize="12sp" />
+
+                                    <com.google.android.material.textfield.TextInputLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content">
+
+                                        <com.google.android.material.textfield.TextInputEditText
+                                            android:id="@+id/etPlan"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:minLines="2"
+                                            android:gravity="top"
+                                            android:inputType="textMultiLine" />
+                                    </com.google.android.material.textfield.TextInputLayout>
+                                </LinearLayout>
+                            </LinearLayout>
+
+                            <!-- Narrative -->
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="12dp"
+                                android:text="Narrative / Free-text"
+                                android:textColor="#4B5563"
+                                android:textSize="12sp" />
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp">
+
+                                <com.google.android.material.textfield.TextInputEditText
+                                    android:id="@+id/etNarrative"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:minLines="4"
+                                    android:gravity="top"
+                                    android:hint="Use SOAP/DAR format or free narrative."
+                                    android:inputType="textMultiLine" />
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        app:cardCornerRadius="16dp"
+                        app:strokeColor="#D1D5DB"
+                        app:strokeWidth="1dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_height="match_parent"
+                                android:layout_width="wrap_content"
+                                android:text="Quick Insert Helpers"
+                                android:textStyle="bold"
+                                android:textColor="#111827"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:layout_height="match_parent"
+                                android:layout_width="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:text="Insert common note structures and summaries from other chartings."
+                                android:textColor="#6B7280"
+                                android:textSize="12sp" />
+
+                            <!-- Buttons -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_marginTop="12dp">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnInsertSoap"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Insert SOAP skeleton"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_note"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnInsertDar"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Insert DAR skeleton"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_layout"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+                            </LinearLayout>
+
+                            <!-- Summaries -->
+                            <TextView
+                                android:layout_height="match_parent"
+                                android:layout_width="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:text="Summaries from other chartings"
+                                android:textColor="#4B5563"
+                                android:textSize="12sp" />
+
+                            <!-- Row 1: Vitals + I&O -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_marginTop="6dp">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnVitalsSummary"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Vitals summary line"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_heartrate"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnIoSummary"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Intake &amp; Output summary"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_water_drop"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+                            </LinearLayout>
+
+                            <!-- Row 2: Meds/MAR + IV infusion -->
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:layout_marginTop="6dp">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnMedsSummary"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Meds / MAR summary"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_drugguide"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+
+                                <Space
+                                    android:layout_width="8dp"
+                                    android:layout_height="match_parent" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/btnIvSummary"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="IV infusion summary"
+                                    android:textSize="12sp"
+                                    android:textAllCaps="false"
+                                    android:backgroundTint="@color/float_transparent"
+                                    android:textColor="?attr/colorOnSurface"
+                                    android:paddingLeft="14dp"
+                                    android:paddingRight="14dp"
+                                    app:cornerRadius="999dp"
+                                    app:strokeWidth="1dp"
+                                    app:icon="@drawable/ic_droplet"
+                                    app:iconTint="?attr/colorOnSurface"
+                                    app:iconPadding="6dp"
+                                    app:iconGravity="textStart" />
+                            </LinearLayout>
+
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- FOOTER BUTTONS -->
+            <LinearLayout
+                android:id="@+id/actionsRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="12dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cancel"
+                    app:cornerRadius="10dp"
+                    app:strokeWidth="1dp"
+                    android:backgroundTint="#E5E7EB"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Save Note"
+                    android:backgroundTint="#16A34A"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</FrameLayout>

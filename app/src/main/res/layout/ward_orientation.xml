@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootWardOrientation"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingTop="75dp"
+        >
+
+        <!-- Header Title + Subtitle -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtPageTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ward Orientation (CI)"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#0F172A" />
+
+            <TextView
+                android:id="@+id/txtPageSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Narrate what it’s really like working in each ward so student nurses feel prepared before stepping in."
+                android:textSize="13sp"
+                android:textColor="#6B7280" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNewOrientation"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" New Orientation"
+                app:icon="@drawable/ic_add_24"
+                app:iconPadding="8dp"
+                android:layout_gravity="right"
+                app:iconTint="@color/button_text_tint"
+                android:backgroundTint="@color/tab_green_700"
+                android:textColor="@color/button_text_tint"
+                app:cornerRadius="10dp"
+                app:iconGravity="textStart" />
+
+        </LinearLayout>
+
+        <!-- Search + Ward Filter row -->
+        <LinearLayout
+            android:id="@+id/layoutSearchFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_filter_rounded">
+
+            <!-- Search box -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="48dp"
+                android:orientation="horizontal"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/iconSearch"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:src="@drawable/ic_search" />
+
+                <EditText
+                    android:id="@+id/editSearch"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:hint="Search by ward, topic, or key phrase..."
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"
+                    android:textSize="13sp"
+                    android:textColor="#111827"
+                    android:textColorHint="#9CA3AF" />
+            </LinearLayout>
+
+            <!-- Ward dropdown -->
+            <LinearLayout
+                android:id="@+id/layoutWardFilter"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginStart="10dp"
+                android:orientation="horizontal"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/txtWardFilterLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All wards"
+                    android:textSize="13sp"
+                    android:textColor="#0F172A" />
+
+                <ImageView
+                    android:id="@+id/iconWardFilter"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginStart="6dp"
+                    android:src="@drawable/ic_chevron_down"
+                    app:tint="#6B7280" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- RecyclerView for cards -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerWardOrientations"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="16dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp"
+            android:overScrollMode="never" />
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

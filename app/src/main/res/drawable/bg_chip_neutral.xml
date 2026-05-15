@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Background color (light neutral) -->
+    <solid android:color="#F1F5F9" />
+
+    <!-- Pill radius -->
+    <corners android:radius="50dp" />
+
+    <!-- Soft border -->
+    <stroke
+        android:width="1dp"
+        android:color="#E2E8F0" />
+
+    <!-- Inner padding -->
+    <padding
+        android:left="12dp"
+        android:top="6dp"
+        android:right="12dp"
+        android:bottom="6dp" />
+</shape>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE ONLY -->
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="75dp"
+            android:text="Competency"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <!-- CHIPS ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:id="@+id/tvDetailCategoryChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="TEST"
+                android:textSize="11sp"
+                android:textColor="#0F172A"
+                android:background="@drawable/bg_chip_neutral" />
+
+            <TextView
+                android:id="@+id/tvDetailViewOnlyChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="View-only competency standard"
+                android:textSize="11sp"
+                android:textColor="#0E766E"
+                android:background="@drawable/chip_greens" />
+        </LinearLayout>
+
+        <!-- UPDATED TIME -->
+        <TextView
+            android:id="@+id/tvDetailUpdated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Updated 11 days ago"
+            android:textSize="11sp"
+            android:textColor="#0E766E" />
+
+
+        <!-- CARD 1: WHAT THIS MEANS -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardCornerRadius="18dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvWhatHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="What this competency means in practice"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#0F172A" />
+
+                <TextView
+                    android:id="@+id/tvWhatBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Description of the skill and its competencies"
+                    android:textSize="13sp"
+                    android:textColor="#0F172A" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- CARD 2: WHY THIS MATTERS -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="18dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvWhyHeader"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Why nurses must master this competency"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#0F172A" />
+
+                <TextView
+                    android:id="@+id/tvWhyBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Its required to achieve your goal yea"
+                    android:textSize="13sp"
+                    android:textColor="#0F172A" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- CARD 3: NURSE EXPLANATIONS -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="18dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvNurseExplanationsHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nurse explanations"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#0F172A" />
+
+                <TextView
+                    android:id="@+id/tvNurseExplanationsSub"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="These are written in the voice of your instructors or practicing nurses so you understand how this looks at the bedside."
+                    android:textSize="12sp"
+                    android:textColor="#0F172A" />
+
+                <!-- Dynamic explanations -->
+                <LinearLayout
+                    android:id="@+id/layoutExplanationsContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- STATIC RIGHT CARD MOVED UNDER (SINGLE COLUMN) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFutureNurse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:cardCornerRadius="18dp"
+            >
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvFutureHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="How this affects your future as a nurse"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#0F172A" />
+
+                <TextView
+                    android:id="@+id/tvFutureBody"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="- RLE performance evaluation\n- OSCE / return demonstrations\n- Staff nurse probation and orientation\n- Patient safety and quality indicators\n\nUse these requirements as a checklist of what you should be confident doing before graduation."
+                    android:textSize="12sp"
+                    android:textColor="#0F172A" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

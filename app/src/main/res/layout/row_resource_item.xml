@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="12dp"
+    android:layout_marginVertical="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="14dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="?attr/colorOutline"
+    app:cardBackgroundColor="?attr/colorSurface">
+    <!--app:cardElevation="3dp"-->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="72dp"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            style="@style/TextAppearance.NurSync.ResourceTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toStartOf="@id/actions"
+            android:text="Sample Resource.pdf" />
+
+        <TextView
+            android:id="@+id/tvMeta"
+            style="@style/TextAppearance.NurSync.ResourceMeta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvTitle"
+            android:layout_toStartOf="@id/actions"
+            android:layout_marginTop="4dp"
+            android:text="CHNN211 • 2.1 MB • Sep 14, 2025" />
+
+        <TextView
+            android:id="@+id/tvBadge"
+            style="@style/TextAppearance.NurSync.ResourceBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/tvTitle"
+            android:layout_toEndOf="@id/tvMeta"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_badge_u18"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="NEW"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/actions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal"
+            android:gravity="end|center_vertical">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/btnDownload"
+                style="@style/Widget.NurSync.ActionButton"
+                android:layout_marginEnd="6dp"
+                app:tint="?attr/colorOnSurfaceVariant"
+                app:srcCompat="@drawable/ic_download"
+                android:contentDescription="@string/download" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/btnOpen"
+                style="@style/Widget.NurSync.ActionButton"
+                app:srcCompat="@drawable/ic_open"
+                app:tint="?attr/colorOnSurfaceVariant"
+                android:contentDescription="@string/open" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</com.google.android.material.card.MaterialCardView>

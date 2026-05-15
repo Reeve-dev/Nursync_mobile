@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootSkillChecklistDetail"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#F8FAFF">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="75dp">
+
+            <!-- Header: Title -->
+            <TextView
+                android:id="@+id/txtChecklistTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Gago eto detail"
+                android:textColor="#020617"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <!-- Status + chips row (REPLACED WITH LITERAL CHIPS) -->
+            <LinearLayout
+                android:id="@+id/layoutHeaderChips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="8dp">
+
+                <!-- Status chip -->
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Published"
+                    android:textSize="11sp"
+                    android:textColor="@color/white"
+                    app:chipBackgroundColor="@color/tab_green_700"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Vital Signs"
+                    android:textSize="11sp"
+                    android:textColor="#0F172A"
+                    app:chipBackgroundColor="@color/slate_100"
+                app:chipIcon="@drawable/ic_location"
+                app:chipIconTint="#0F172A"
+                app:chipIconVisible="true" />
+
+                <!-- Area / Ward chip -->
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipArea"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="Medical-Surgical (MS)"
+                    android:textSize="11sp"
+                    android:textColor="#0F172A"
+                    app:chipBackgroundColor="@color/slate_100"
+                app:chipIcon="@drawable/ic_location"
+                app:chipIconTint="#0F172A"
+                app:chipIconVisible="true" />
+
+            </LinearLayout>
+
+            <!-- Updated at -->
+            <TextView
+                android:id="@+id/txtChecklistUpdatedAt"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Updated 1 hour ago"
+                android:textColor="#64748B"
+                android:textSize="11sp" />
+
+            <!-- Short summary -->
+            <TextView
+                android:id="@+id/txtChecklistSummary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Short Summary"
+                android:textColor="#0F172A"
+                android:textSize="13sp" />
+
+            <!-- Tags / empty state -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardChecklistTags"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="14dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp">
+
+                    <TextView
+                        android:id="@+id/txtChecklistTags"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No tags for this checklist."
+                        android:textColor="#64748B"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Overview card -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardOverview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                app:cardCornerRadius="16dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Overview"
+                        android:textStyle="bold"
+                        android:textSize="13sp"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:id="@+id/txtOverviewCategory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Category: Vital Signs"
+                        android:textColor="#1E293B"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/txtOverviewArea"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Area: Medical-Surgical (MS)"
+                        android:textColor="#1E293B"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/txtOverviewCreated"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Created: Nov 18, 2025 - 07:32 AM"
+                        android:textColor="#64748B"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Before the Skill -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardBeforeSkill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Before the Skill (Preparation)"
+                        android:textStyle="bold"
+                        android:textSize="13sp"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:id="@+id/txtBeforeSkill"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Before the Skill (Preparation)"
+                        android:textColor="#1E293B"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- After the Skill -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAfterSkill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="After the Skill (Follow-up &amp; Documentation)"
+                        android:textStyle="bold"
+                        android:textSize="13sp"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:id="@+id/txtAfterSkill"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="After the Skill (Follow-up &amp; Documentation)"
+                        android:textColor="#1E293B"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Safety Notes -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSafetyNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Safety Notes &amp; “What Can Go Wrong”"
+                        android:textStyle="bold"
+                        android:textSize="13sp"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:id="@+id/txtSafetyNotes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Safety notes text..."
+                        android:textColor="#B91C1C"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Equipment Needed -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardEquipment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:cardCornerRadius="16dp"
+                app:cardUseCompatPadding="true"
+                app:cardElevation="0dp"
+                app:strokeColor="#E2E8F0"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutEquipmentContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Equipment Needed"
+                        android:textStyle="bold"
+                        android:textSize="13sp"
+                        android:textColor="#0F172A" />
+
+                    <TextView
+                        android:id="@+id/txtEquipmentEmpty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="No equipment listed."
+                        android:textColor="#64748B"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Steps header + list -->
+            <TextView
+                android:id="@+id/txtStepsHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Step-by-Step Skill Flow (Read-only)"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#0F172A" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvSkillSteps"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:clipToPadding="false"
+                android:paddingBottom="8dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

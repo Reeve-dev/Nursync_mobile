@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- very light pink background -->
+    <solid android:color="#FFE4F1" />
+
+    <!-- fully rounded pill -->
+    <corners android:radius="999dp" />
+
+    <!-- optional subtle border -->
+    <stroke
+        android:color="#F472B6" />
+</shape>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- ===== Main section label ===== -->
+    <item
+        android:id="@+id/section_menu"
+        android:title="@string/SN_menu_label">
+        <menu>
+            <item
+                android:id="@+id/nav_sn_dashboard"
+                android:icon="@drawable/ic_dashboard"
+                android:title="@string/dashboard"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_return_demo"
+                android:icon="@drawable/ic_returndemo"
+                android:title="@string/SN_return_demo"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_references"
+                android:icon="@drawable/ic_bookopen"
+                android:title="@string/SN_References"
+                android:checkable="true" />
+
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/clinical_knowledge_menu"
+        android:title="@string/SN_clinical_knowledge">
+        <menu>
+
+        <item
+            android:id="@+id/nav_EmegencyProtocols"
+            android:icon="@drawable/ic_bookopen"
+            android:title="@string/SN_Emergency"
+            android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_drugguide"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/SN_Drug_guide"
+                android:checkable="true" />
+
+
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/SkillsAssessment"
+        android:title="@string/SN_SkillsAssessment">
+        <menu>
+
+            <item
+                android:id="@+id/nav_AssessmentGuides"
+                android:icon="@drawable/ic_bookopen"
+                android:title="@string/SN_AssessmentGuides"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_SkillChecklist"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/SN_Skill_Mastery_Checklists"
+                android:checkable="true" />
+            <item
+                android:id="@+id/nav_WardsOrientation"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/SN_Ward_Orientation"
+                android:checkable="true" />
+            <item
+                android:id="@+id/nav_CompetencyRequirements"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/SN_Compentency_Requirements"
+                android:checkable="true" />
+
+            <item
+                android:id="@+id/nav_ClinicalExperienceSN"
+                android:icon="@drawable/ic_drugguide"
+                android:title="@string/myClinicalExperience"
+                android:checkable="true" />
+
+
+        </menu>
+
+
+
+
+
+    </item>
+
+
+
+
+
+
+    <!-- ===== Account section label ===== -->
+    <item
+        android:id="@+id/section_account"
+        android:title="@string/SN_account_label"
+
+        >
+        <menu>
+            <item
+                android:id="@+id/nav_SN_profile"
+                android:icon="@drawable/ic_profile"
+                android:title="@string/profile"
+                android:checkable="true" />
+            <item
+                android:id="@+id/nav_SN_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/logout"
+                android:checkable="true" />
+        </menu>
+    </item>
+
+</menu>

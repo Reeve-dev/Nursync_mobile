@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="u18_outline">#FFFFFF</color>
+    <color name="u18_ripple">#1FFFFFFF</color>
+
+    <color name="nav_drawer_background">#111827</color>
+    <!-- dark slate-like background -->
+
+    <color name="surface_light_dark">#111827</color>
+    <color name="nav_item_text_enabled">#E5E7EB</color>
+    <!-- light gray for dark background -->
+
+    <color name="button_bg">#FFFFFF</color>      <!-- muted teal -->
+    <color name="button_text">#000000</color>    <!-- white text -->
+
+        <!-- Night-mode background tints -->
+        <color name="chip_green_bg">#064E3B</color>
+        <color name="chip_blue_bg">#1E3A8A</color>
+        <color name="chip_grey_bg">#374151</color>
+
+        <!-- Night text colors -->
+        <color name="chip_green_text">#A7F3D0</color>
+        <color name="chip_blue_text">#93C5FD</color>
+        <color name="chip_grey_text">#E5E7EB</color>
+
+
+
+        <color name="btn_new_patient_bg">#10B981</color>      <!-- Slightly lighter -->
+        <color name="btn_archives_bg">#FB923C</color>
+        <color name="btn_new_patient_text">#FFFFFF</color>
+        <color name="btn_archives_text">#FFFFFF</color>
+
+
+</resources>

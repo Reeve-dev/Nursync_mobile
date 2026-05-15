@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="10dp"
+    android:layout_marginHorizontal="4dp"
+    app:cardCornerRadius="18dp"
+    app:cardUseCompatPadding="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- TITLE + STATUS ICON -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_clipboardcheck"
+                android:layout_marginVertical="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="10dp"/>
+            <TextView
+                android:id="@+id/txtTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Guide Title"
+                android:textSize="17sp"
+                android:textColor="#0F172A"
+                android:textStyle="bold"/>
+
+            <ImageView
+                android:id="@+id/imgStatus"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_circle"
+                app:tint="#D1FAE5" />
+        </LinearLayout>
+
+        <!-- SUMMARY -->
+        <TextView
+            android:id="@+id/txtSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Short summary goes here"
+            android:textColor="#5E6A7E"
+            android:textSize="13sp" />
+
+
+
+        <!-- TAG: PUBLISHED + ANY TAG -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:gravity="center_vertical">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/chip_green"
+            android:gravity="center_vertical">
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_bulleye"
+                app:tint="#059669" />
+
+            <TextView
+                android:id="@+id/txtPublished"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:text="Published guide"
+                android:textSize="11sp"
+                android:textColor="#059669" />
+
+
+        </LinearLayout>
+        <TextView
+            android:id="@+id/txtTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="5dp"
+            android:layout_marginStart="6dp"
+            android:text="Tagz"
+            android:textSize="11sp"
+            android:textColor="#0EA5E9"/>
+    </LinearLayout>
+
+        <!-- UPDATED AGO + PERSPECTIVE -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:src="@drawable/ic_clock"
+                app:tint="#64748B" />
+
+            <TextView
+                android:id="@+id/txtUpdatedAgo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:text="Updated 3 days ago"
+                android:textColor="#64748B"
+                android:textSize="11sp" />
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical">
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_procedureguide"
+            app:tint="#64748B" />
+        <TextView
+            android:id="@+id/txtPerspective"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CI evaluation perspective"
+            android:textColor="#64748B"
+            android:textSize="11sp"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="14dp"
+            android:layout_height="14dp"
+            android:src="@drawable/ic_toga"
+            app:tint="#64748B" />
+        <TextView
+            android:id="@+id/txtforStudent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="For Student nurses"
+            android:textColor="#64748B"
+            android:textSize="11sp"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+        <!-- TAG CHIPS FLEXBOX -->
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/layoutTags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:flexWrap="wrap"
+            android:layout_marginStart="6dp"
+            app:justifyContent="flex_start">
+
+            <!-- Static tags -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="How nurses are evaluated"
+                android:textSize="11sp"
+                android:textColor="#4D7C0F"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:background="@drawable/chip_eval_green" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DAR / SOAP / PIE"
+                android:textSize="11sp"
+                android:textColor="#0F766E"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:background="@drawable/chip_eval_teal" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tips from practice"
+                android:textSize="11sp"
+                android:textColor="#6366F1"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:background="@drawable/chip_eval_purple" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Common mistakes"
+                android:textSize="11sp"
+                android:textColor="#DB2777"
+                android:layout_marginEnd="6dp"
+                android:layout_marginBottom="6dp"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:background="@drawable/chip_eval_pink" />
+
+        </com.google.android.flexbox.FlexboxLayout>
+
+
+        <!-- BUTTON ROW -->
+        <!-- BUTTON ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="start"
+            android:layout_marginTop="16dp"
+            android:paddingTop="6dp">
+
+            <!-- OPEN GUIDE -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpen"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Open Guide"
+                android:textAllCaps="false"
+                android:textColor="#0F172A"
+                android:textSize="13sp"
+                app:icon="@drawable/ic_eye"
+                app:iconTint="#0F172A"
+                app:iconPadding="8dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="#CBD5E1"
+                app:cornerRadius="10dp"
+                android:paddingHorizontal="18dp"
+                android:paddingVertical="8dp" />
+
+            <!-- EDIT -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:text="Edit"
+                android:textAllCaps="false"
+                android:textSize="13sp"
+                android:textColor="#B45309"
+            android:backgroundTint="@android:color/white"
+            app:cornerRadius="10dp"
+            app:icon="@drawable/ic_pencil"
+            app:iconTint="#B45309"
+            app:iconGravity="textStart"
+            app:iconPadding="6dp"
+            app:strokeColor="#FBBF24"
+            app:strokeWidth="1dp"
+            android:paddingHorizontal="18dp"
+            android:paddingVertical="8dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

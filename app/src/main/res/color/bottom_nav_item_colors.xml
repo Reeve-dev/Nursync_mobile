@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected/Checked -->
+    <item android:state_checked="true" android:color="@color/tab_green_700"/>
+    <item android:state_selected="true" android:color="@color/tab_green_700"/>
+    <!-- Disabled -->
+    <item android:state_enabled="false" android:color="?attr/colorOnSurface" android:alpha="0.38"/>
+    <!-- Default -->
+    <item android:color="?attr/colorOnSurface"/>
+</selector>

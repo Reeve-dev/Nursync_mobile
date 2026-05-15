@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootSkillChecklist"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFF"
+    android:padding="16dp">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="75dp">
+
+            <!-- Header title + subtitle -->
+            <TextView
+                android:id="@+id/txtSkillHeaderTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skill Mastery Checklists"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#020617" />
+
+            <TextView
+                android:id="@+id/txtSkillHeaderSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="View how real nurses perform core clinical skills step-by-step. All checklists are read-only — like shadowing at the bedside."
+                android:textSize="12sp"
+                android:textColor="#64748B" />
+
+            <!-- Search bar (TextInputLayout + EditText) -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilSkillSearch"
+                style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="Search guides by title, rubric, or documentation tips..."
+                android:background="@drawable/bg_searchbox"
+                app:startIconDrawable="@drawable/ic_search_resize"
+                app:boxBackgroundMode="filled">
+
+                <EditText
+                    android:id="@+id/etSkillSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="14sp"
+                    android:background="@android:color/transparent"
+                    android:singleLine="true"
+                    android:imeOptions="actionSearch" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Filters row -->
+            <LinearLayout
+                android:id="@+id/layoutFiltersRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                >
+
+                <!-- Category dropdown -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilSkillCategory"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense.ExposedDropdownMenu"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+
+                    android:layout_marginEnd="8dp"
+                   >
+
+                    <AutoCompleteTextView
+                        android:id="@+id/dropdownSkillCategory"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:focusable="false"
+                        android:textColor="#0F172A"
+                        android:background="@android:color/transparent"
+                        android:textSize="14sp"
+                        android:paddingVertical="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Ward dropdown -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilSkillWard"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.FilledBox.Dense.ExposedDropdownMenu"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                   >
+
+                    <AutoCompleteTextView
+                        android:id="@+id/dropdownSkillWard"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="none"
+                        android:focusable="false"
+                        android:textColor="#0F172A"
+                        android:background="@android:color/transparent"
+                        android:textSize="14sp"
+                        android:paddingVertical="12dp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+            </LinearLayout>
+
+            <!-- RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvSkillChecklists"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:clipToPadding="false"
+                android:paddingBottom="8dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

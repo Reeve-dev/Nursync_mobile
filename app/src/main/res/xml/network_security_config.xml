@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Allow your LAN host -->
+        <domain includeSubdomains="true">192.168.100.15</domain>
+        <domain includeSubdomains="true">nursync.online</domain>
+        <!-- If you later use a domain name, add it here too -->
+        <!-- <domain includeSubdomains="true">nursync.yourdomain.com</domain> -->
+    </domain-config>
+</network-security-config>

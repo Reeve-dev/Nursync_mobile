@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="6dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardUseCompatPadding="true"
+    app:cardCornerRadius="18dp"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="347dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <!-- TITLE -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="314dp"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="Hand Hygiene (5 Moments of Hand Hygiene)"
+                android:textColor="?attr/colorOnSurface"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imgProcedureIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/bg_ep_status_published"
+                android:src="@drawable/ic_procedureguide"
+                app:tint="#1CBF9A" />
+        </LinearLayout>
+        <!-- DESCRIPTION -->
+        <TextView
+            android:id="@+id/tvDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Perform hand hygiene at WHO 5 Moments; alcohol-based rub."
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="12sp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <!-- META CHIPS (AREA + BIG STATUS PILL) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipArea"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Community Health (CHN)"
+                android:textColor="@color/white"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textSize="12sp"
+                app:chipIconVisible="true"
+                app:chipIconTint="@color/white"
+                app:iconStartPadding="6dp"
+                app:iconEndPadding="4dp"
+                app:chipCornerRadius="20dp"
+                app:chipStrokeWidth="0dp" />
+
+
+            <TextView
+                android:id="@+id/badgeStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:background="@drawable/chip_green"
+                android:text="Published"
+                android:textColor="#059669"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- MINI FLAGS ROW: PUBLISHED/DRAFT + VIDEO LABEL -->
+        <!-- MINI FLAGS: STATUS + VIDEO -->
+        <LinearLayout
+            android:id="@+id/layoutFlags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- LEFT SIDE: STATUS FLAG -->
+            <LinearLayout
+                android:id="@+id/layoutFlagStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/iconFlagStatus"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/ic_lock"
+                    app:tint="?attr/colorOnSurfaceVariant" />
+
+                <TextView
+                    android:id="@+id/tvFlagStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Published"
+                    android:textSize="11sp"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+
+            <!-- VIDEO FLAG (optional) -->
+            <LinearLayout
+                android:id="@+id/layoutFlagVideo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginStart="10dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:id="@+id/iconFlagVideo"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginEnd="4dp"
+                    android:src="@drawable/ic_video"
+                    app:tint="?attr/colorOnSurfaceVariant" />
+
+                <TextView
+                    android:id="@+id/tvFlagVideo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Video"
+                    android:textSize="11sp"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+
+            <!-- RIGHT SIDE: UPDATED TIMESTAMP -->
+            <TextView
+                android:id="@+id/tvUpdated"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="end"
+                android:text="Updated 3 days ago"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:textSize="11sp"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+
+
+
+        <!-- TAGS -->
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/layoutTags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:flexWrap="wrap"
+            app:justifyContent="flex_start" />
+
+        <!-- BOTTOM ACTION ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- LEFT BUTTONS -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <!-- OPEN GUIDE -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOpen"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Open Guide"
+                    android:textColor="?attr/colorOnSurface"
+                    android:backgroundTint="@android:color/transparent"
+                    app:icon="@drawable/ic_eye"
+                    app:strokeWidth="1dp"
+                    app:iconPadding="8dp"
+                    app:iconGravity="textStart"
+                    app:iconTint="?attr/colorOnSurface"
+                    app:cornerRadius="9dp" />
+
+                <!-- ASSIST -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAssist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Assist Mode"
+                    android:visibility="gone"
+                    android:textColor="#2563EB"
+                    android:backgroundTint="@android:color/transparent"
+                    app:strokeColor="#2563EB"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="999dp" />
+
+                <!-- EDIT -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEdit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Edit"
+                    android:textColor="#1E293B"
+                    android:backgroundTint="@android:color/transparent"
+                    app:strokeColor="#1E293B"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="9dp"
+                    app:icon="@drawable/ic_pencil"
+                    app:iconPadding="8dp"
+                    app:iconTint="?attr/colorOnSurface"
+
+                    app:iconGravity="textStart"/>
+            </LinearLayout>
+
+            <!-- UPDATED TEXT -->
+
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Checked / selected -->
+    <item android:state_checked="true">
+        <inset
+            android:drawable="@drawable/bg_badge_u18"
+            android:insetLeft="16dp"
+            android:insetRight="100dp"
+            android:insetTop="4dp"
+            android:insetBottom="4dp" />
+    </item>
+
+    <!-- Pressed (while tapping) -->
+    <item android:state_pressed="true">
+        <inset
+            android:drawable="@drawable/bg_badge_u18"
+            android:insetLeft="16dp"
+            android:insetRight="100dp"
+            android:insetTop="4dp"
+            android:insetBottom="4dp" />
+    </item>
+
+    <!-- Focused (keyboard/TV) -->
+    <item android:state_focused="true">
+        <inset
+            android:drawable="@drawable/bg_badge_u18"
+            android:insetLeft="16dp"
+            android:insetRight="100dp"
+            android:insetTop="4dp"
+            android:insetBottom="4dp" />
+    </item>
+
+    <!-- Default: transparent -->
+    <item android:drawable="@android:color/transparent" />
+
+</selector>

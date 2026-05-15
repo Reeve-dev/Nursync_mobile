@@ -1,0 +1,17 @@
+{
+  "name": "nursync-mobile-rn",
+  "private": true,
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./node_modules/react-native/cli.js start --config metro.config.js",
+    "bundle:android": "node ./node_modules/react-native/cli.js bundle --platform android --dev false --entry-file index.js --bundle-output ../app/src/main/assets/index.android.bundle --assets-dest ../app/src/main/res --config metro.config.js"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.74.5"
+  },
+  "devDependencies": {
+    "@react-native/metro-config": "^0.74.0"
+  }
+}
